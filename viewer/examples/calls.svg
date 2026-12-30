@@ -1,0 +1,2426 @@
+<svg xmlns="http://www.w3.org/2000/svg" data-generator="rustc-lens" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title description" width="1240" height="742" viewBox="0 0 1240.0000 742.0000" font-family="DejaVu Sans,sans-serif" data-layout="crates" data-metric="calls">
+<title id="title">harlanw/viztools · Calls · Rustc Lens</title>
+<desc id="description">373 functions. Recorded calls, including repeated sites. Tile area follows expression count within each crate. Crate shares use the selected expression total. Color shows Calls in sites. Hatched tiles have no measurement. An asterisk marks a partial value.</desc>
+<defs>
+<linearGradient id="scale"><stop stop-color="#69d2df"/><stop offset=".5" stop-color="#fff1ab"/><stop offset="1" stop-color="#ff8646"/></linearGradient>
+<pattern id="missing" patternUnits="userSpaceOnUse" width="8" height="8"><rect width="8" height="8" fill="#304253"/><path d="M-1 1L1 -1 M0 8L8 0 M7 9L9 7" stroke="#475b6f" stroke-width="1.3"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#0d151e"/>
+<g transform="translate(28 20)">
+<rect width="9" height="18" rx="1.5" fill="#69d2df"/><rect x="11" width="7" height="7" rx="1.5" fill="#ff8646"/><rect x="11" y="9" width="7" height="9" rx="1.5" fill="#fff1ab"/>
+<text x="27" y="14" font-size="13" font-weight="bold" letter-spacing="1.6" fill="#f1f7fb">RUSTC LENS</text>
+<text x="148" y="14" font-family="DejaVu Sans Mono,monospace" font-size="13" fill="#acbfce">/  harlanw/viztools</text>
+<text y="57" font-size="32" font-weight="bold" fill="#f1f7fb">Calls</text>
+</g>
+<g id="legend" transform="translate(1212.00 20)" fill="#acbfce" font-size="14" text-anchor="end">
+<text y="15">Workspace  ·  Square root  ·  sites</text>
+<g font-size="15" font-family="DejaVu Sans Mono,monospace" fill="#f1f7fb"><text x="-410" y="52">0</text><rect x="-396" y="40" width="352" height="12" rx="3" fill="url(#scale)"/><text y="52">163</text></g>
+</g>
+<g id="treemap" transform="translate(28 98)" font-family="DejaVu Sans Mono,monospace">
+<g class="crate-heading" data-crate-id="86b24ae820bba85a1bb7587a7cc283d3" transform="translate(0.0000 0.0000)">
+<title>lens_core · 38.24% of selected expressions · 86b24ae820bba85a1bb7587a7cc283d3</title>
+<rect width="607.1337" height="34" fill="#1b3040"/>
+<text x="11" y="22" font-size="14" font-weight="bold" fill="#f1f7fb">lens_core</text>
+<text x="596.1337" y="22" font-size="12" text-anchor="end" fill="#acbfce">38.24% expr.</text>
+</g>
+<g class="crate-heading" data-crate-id="9dbda6409b0e5a71182e197fa1b6a3c5" transform="translate(623.1337 0.0000)">
+<title>lens · 29.79% of selected expressions · 9dbda6409b0e5a71182e197fa1b6a3c5</title>
+<rect width="560.8663" height="34" fill="#1b3040"/>
+<text x="11" y="22" font-size="14" font-weight="bold" fill="#f1f7fb">lens</text>
+<text x="549.8663" y="22" font-size="12" text-anchor="end" fill="#acbfce">29.79% expr.</text>
+</g>
+<g class="crate-heading" data-crate-id="e5ce749d23cf5c93258d5fadfc05d28e" transform="translate(0.0000 332.1510)">
+<title>lens_svg · 17.69% of selected expressions · e5ce749d23cf5c93258d5fadfc05d28e</title>
+<rect width="601.0089" height="34" fill="#1b3040"/>
+<text x="11" y="22" font-size="14" font-weight="bold" fill="#f1f7fb">lens_svg</text>
+<text x="590.0089" y="22" font-size="12" text-anchor="end" fill="#acbfce">17.69% expr.</text>
+</g>
+<g class="crate-heading" data-crate-id="14be24a440b23503588721b4956d5580" transform="translate(617.0089 332.1510)">
+<title>lens_compiler · 14.28% of selected expressions · 14be24a440b23503588721b4956d5580</title>
+<rect width="566.9911" height="34" fill="#1b3040"/>
+<text x="11" y="22" font-size="14" font-weight="bold" fill="#f1f7fb">lens_compiler</text>
+<text x="555.9911" y="22" font-size="12" text-anchor="end" fill="#acbfce">14.28% expr.</text>
+</g>
+<g class="tile" data-id="86b24ae820bba85a5047708dd23be20d" data-status="exact" data-value="58">
+<title>lens_core · storage::json::Parser::&lt;&apos;_&gt;::value
+58 sites · exact
+crates/lens-core/src/storage/json.rs:242 · 241 expressions</title>
+<rect x="0.0000" y="34.0000" width="54.9706" height="87.1457" fill="#ffdc98" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="27.485" y="73.613" font-weight="bold" font-size="11">value</text><text x="27.485" y="88.573" font-size="10">58</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85a547cb3bb75506b33" data-status="exact" data-value="48">
+<title>lens_core · &lt;storage::json::Value as std::fmt::Display&gt;::fmt
+48 sites · exact
+crates/lens-core/src/storage/json.rs:185 · 202 expressions</title>
+<rect x="0.0000" y="121.1457" width="54.9706" height="73.0433" fill="#ffe8a2" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="27.485" y="153.707" font-weight="bold" font-size="11">fmt</text><text x="27.485" y="168.667" font-size="10">48</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85a78db585707da0de4" data-status="exact" data-value="33">
+<title>lens_core · storage::json::quote
+33 sites · exact
+crates/lens-core/src/storage/json.rs:168 · 134 expressions</title>
+<rect x="54.9706" y="34.0000" width="46.2412" height="57.6016" fill="#f0eeb0" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aadc418e6d1e9e03c" data-status="exact" data-value="22">
+<title>lens_core · storage::json::Parser::&lt;&apos;_&gt;::string
+22 sites · exact
+crates/lens-core/src/storage/json.rs:370 · 110 expressions</title>
+<rect x="101.2119" y="34.0000" width="37.9592" height="57.6016" fill="#d7e9b9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a7c8f1644778b4ae8" data-status="exact" data-value="25">
+<title>lens_core · storage::json::Parser::&lt;&apos;_&gt;::number
+25 sites · exact
+crates/lens-core/src/storage/json.rs:320 · 103 expressions</title>
+<rect x="139.1711" y="34.0000" width="35.5436" height="57.6016" fill="#deeab6" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85af9ff0f2fabeff460" data-status="exact" data-value="19">
+<title>lens_core · storage::json::Parser::&lt;&apos;_&gt;::unicode
+19 sites · exact
+crates/lens-core/src/storage/json.rs:356 · 86 expressions</title>
+<rect x="54.9706" y="91.6016" width="35.0707" height="48.7432" fill="#cfe7bb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a7e9d5353d1dcafe5" data-status="exact" data-value="10">
+<title>lens_core · storage::json::Parser::&lt;&apos;_&gt;::code_unit
+10 sites · exact
+crates/lens-core/src/storage/json.rs:344 · 52 expressions</title>
+<rect x="54.9706" y="140.3448" width="35.0707" height="29.4726" fill="#b3e1c5" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a9fa263548516fdbb" data-status="exact" data-value="7">
+<title>lens_core · &lt;storage::json::Value as std::fmt::Debug&gt;::fmt
+7 sites · exact
+crates/lens-core/src/storage/json.rs:8 · 43 expressions</title>
+<rect x="54.9706" y="169.8174" width="35.0707" height="24.3716" fill="#a7dfc9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a5ab44d533f64a4ba" data-status="exact" data-value="4">
+<title>lens_core · storage::json::Parser::&lt;&apos;_&gt;::digits
+4 sites · exact
+crates/lens-core/src/storage/json.rs:310 · 34 expressions</title>
+<rect x="90.0413" y="91.6016" width="28.2245" height="23.9449" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a5e2d75ec3dae58c" data-status="exact" data-value="2">
+<title>lens_core · &lt;storage::json::Value as std::cmp::PartialEq&gt;::eq
+2 sites · exact
+crates/lens-core/src/storage/json.rs:8 · 34 expressions</title>
+<rect x="118.2658" y="91.6016" width="28.2245" height="23.9449" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a7c7c0b0bdf61ed24" data-status="exact" data-value="12">
+<title>lens_core · &lt;storage::json::Value as std::clone::Clone&gt;::clone
+12 sites · exact
+crates/lens-core/src/storage/json.rs:8 · 34 expressions</title>
+<rect x="146.4903" y="91.6016" width="28.2245" height="23.9449" fill="#bae3c3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a96b847b11b856072" data-status="exact" data-value="8">
+<title>lens_core · storage::json::Value::parse
+8 sites · exact
+crates/lens-core/src/storage/json.rs:87 · 34 expressions</title>
+<rect x="90.0413" y="115.5465" width="22.2426" height="30.3846" fill="#abe0c8" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a1631fd90caea7cfd" data-status="exact" data-value="7">
+<title>lens_core · storage::json::Value::text
+7 sites · exact
+crates/lens-core/src/storage/json.rs:151 · 27 expressions</title>
+<rect x="90.0413" y="145.9311" width="22.2426" height="24.1289" fill="#a7dfc9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85af05c615066a9d938" data-status="exact" data-value="7">
+<title>lens_core · storage::json::Value::rows
+7 sites · exact
+crates/lens-core/src/storage/json.rs:161 · 27 expressions</title>
+<rect x="90.0413" y="170.0600" width="22.2426" height="24.1289" fill="#a7dfc9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85af999703e6f18b957" data-status="exact" data-value="7">
+<title>lens_core · storage::json::Value::uint
+7 sites · exact
+crates/lens-core/src/storage/json.rs:156 · 27 expressions</title>
+<rect x="112.2839" y="115.5465" width="24.0805" height="22.2873" fill="#a7dfc9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ad0a3465c9a246107" data-status="exact" data-value="6">
+<title>lens_core · storage::json::Parser::&lt;&apos;_&gt;::error
+6 sites · exact
+crates/lens-core/src/storage/json.rs:224 · 26 expressions</title>
+<rect x="136.3643" y="115.5465" width="23.1886" height="22.2873" fill="#a3decb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aa24289435ef7f28e" data-status="exact" data-value="2">
+<title>lens_core · storage::json::Parser::&lt;&apos;_&gt;::take
+2 sites · exact
+crates/lens-core/src/storage/json.rs:230 · 17 expressions</title>
+<rect x="159.5530" y="115.5465" width="15.1618" height="22.2873" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a1cbf84b9750fd47b" data-status="exact" data-value="5">
+<title>lens_core · storage::json::Value::set
+5 sites · exact
+crates/lens-core/src/storage/json.rs:108 · 16 expressions</title>
+<rect x="112.2839" y="137.8338" width="16.5777" height="19.1847" fill="#9eddcd" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85af2c2647ac69a293e" data-status="exact" data-value="1">
+<title>lens_core · storage::json::Parser::&lt;&apos;_&gt;::skip
+1 sites · exact
+crates/lens-core/src/storage/json.rs:237 · 16 expressions</title>
+<rect x="112.2839" y="157.0186" width="16.5777" height="19.1847" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ae460b2d7f5f1524c" data-status="exact" data-value="3">
+<title>lens_core · storage::json::Value::extend
+3 sites · exact
+crates/lens-core/src/storage/json.rs:114 · 15 expressions</title>
+<rect x="112.2839" y="176.2033" width="16.5777" height="17.9857" fill="#92dad1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a3a2c7b1110a23f1f" data-status="exact" data-value="2">
+<title>lens_core · storage::json::Value::as_f64
+2 sites · exact
+crates/lens-core/src/storage/json.rs:132 · 13 expressions</title>
+<rect x="128.8616" y="137.8338" width="17.0312" height="15.1725" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a2a9d0a758aed0d23" data-status="exact" data-value="3">
+<title>lens_core · storage::json::Value::as_object
+3 sites · exact
+crates/lens-core/src/storage/json.rs:145 · 11 expressions</title>
+<rect x="145.8927" y="137.8338" width="14.4110" height="15.1725" fill="#92dad1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ae4dd4b1b2b27873d" data-status="exact" data-value="3">
+<title>lens_core · storage::json::Value::as_array
+3 sites · exact
+crates/lens-core/src/storage/json.rs:139 · 11 expressions</title>
+<rect x="160.3037" y="137.8338" width="14.4110" height="15.1725" fill="#92dad1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a2b7b6a25a1d97375" data-status="exact" data-value="4">
+<title>lens_core · storage::json::Value::array
+4 sites · exact
+crates/lens-core/src/storage/json.rs:99 · 8 expressions</title>
+<rect x="128.8616" y="153.0064" width="11.5840" height="13.7275" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a5f1479512e86dd14" data-status="exact" data-value="3">
+<title>lens_core · storage::json::Parser::&lt;&apos;_&gt;::next
+3 sites · exact
+crates/lens-core/src/storage/json.rs:227 · 8 expressions</title>
+<rect x="128.8616" y="166.7339" width="11.5840" height="13.7275" fill="#92dad1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a76bab9761e3051a9" data-status="exact" data-value="1">
+<title>lens_core · storage::json::Value::as_u64
+1 sites · exact
+crates/lens-core/src/storage/json.rs:126 · 8 expressions</title>
+<rect x="128.8616" y="180.4614" width="11.5840" height="13.7275" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a1b004f4b0015bb10" data-status="exact" data-value="1">
+<title>lens_core · storage::json::Value::get
+1 sites · exact
+crates/lens-core/src/storage/json.rs:102 · 7 expressions</title>
+<rect x="140.4455" y="153.0064" width="11.4231" height="12.1808" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a94e70bb265c418a8" data-status="exact" data-value="1">
+<title>lens_core · storage::json::Value::as_str
+1 sites · exact
+crates/lens-core/src/storage/json.rs:120 · 7 expressions</title>
+<rect x="151.8686" y="153.0064" width="11.4231" height="12.1808" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85af9954dfe7b76b422" data-status="exact" data-value="2">
+<title>lens_core · &lt;storage::json::Value as std::ops::Index&lt;&amp;str&gt;&gt;::index
+2 sites · exact
+crates/lens-core/src/storage/json.rs:81 · 7 expressions</title>
+<rect x="163.2917" y="153.0064" width="11.4231" height="12.1808" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a4953e58af914afae" data-status="exact" data-value="2">
+<title>lens_core · storage::json::Value::object
+2 sites · exact
+crates/lens-core/src/storage/json.rs:96 · 5 expressions</title>
+<rect x="140.4455" y="165.1871" width="10.2808" height="9.6673" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a93b6a3ab46e72cdb" data-status="exact" data-value="2">
+<title>lens_core · &lt;storage::json::Value as std::convert::From&lt;&amp;std::string::String&gt;&gt;::from
+2 sites · exact
+crates/lens-core/src/storage/json.rs:40 · 5 expressions</title>
+<rect x="140.4455" y="174.8544" width="10.2808" height="9.6673" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a9a09d868920709aa" data-status="exact" data-value="1">
+<title>lens_core · &lt;storage::json::Value as std::convert::From&lt;std::option::Option&lt;T&gt;&gt;&gt;::from
+1 sites · exact
+crates/lens-core/src/storage/json.rs:70 · 5 expressions</title>
+<rect x="140.4455" y="184.5217" width="10.2808" height="9.6673" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ac0be3ee1815e9eb9" data-status="exact" data-value="2">
+<title>lens_core · &lt;storage::json::Value as std::convert::From&lt;&amp;str&gt;&gt;::from
+2 sites · exact
+crates/lens-core/src/storage/json.rs:35 · 5 expressions</title>
+<rect x="150.7263" y="165.1871" width="11.9942" height="8.2862" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ad6cf3ff4d5c81f14" data-status="exact" data-value="1">
+<title>lens_core · &lt;storage::json::Value as std::convert::From&lt;usize&gt;&gt;::from
+1 sites · exact
+crates/lens-core/src/storage/json.rs:60 · 5 expressions</title>
+<rect x="162.7205" y="165.1871" width="11.9942" height="8.2862" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a1174c1f9539079bb" data-status="exact" data-value="1">
+<title>lens_core · &lt;storage::json::Value as std::convert::From&lt;std::string::String&gt;&gt;::from
+1 sites · exact
+crates/lens-core/src/storage/json.rs:30 · 4 expressions</title>
+<rect x="150.7263" y="173.4734" width="7.6763" height="10.3578" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a56801cac832a0338" data-status="exact" data-value="1">
+<title>lens_core · &lt;storage::json::Value as std::convert::From&lt;u64&gt;&gt;::from
+1 sites · exact
+crates/lens-core/src/storage/json.rs:55 · 4 expressions</title>
+<rect x="150.7263" y="183.8312" width="7.6763" height="10.3578" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a8a424be8615df632" data-status="exact" data-value="1">
+<title>lens_core · &lt;storage::json::Value as std::convert::From&lt;f64&gt;&gt;::from
+1 sites · exact
+crates/lens-core/src/storage/json.rs:65 · 4 expressions</title>
+<rect x="158.4026" y="173.4734" width="8.1561" height="9.7485" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a9899dfa4417c93c6" data-status="exact" data-value="1">
+<title>lens_core · &lt;storage::json::Value as std::convert::From&lt;std::vec::Vec&lt;T&gt;&gt;&gt;::from
+1 sites · exact
+crates/lens-core/src/storage/json.rs:75 · 4 expressions</title>
+<rect x="166.5587" y="173.4734" width="8.1561" height="9.7485" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ae423b53c094f3966" data-status="exact" data-value="1">
+<title>lens_core · &lt;storage::json::Value as std::convert::From&lt;bool&gt;&gt;::from
+1 sites · exact
+crates/lens-core/src/storage/json.rs:50 · 4 expressions</title>
+<rect x="158.4026" y="183.2219" width="7.2498" height="10.9671" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85af236855602a555e4" data-status="exact" data-value="1">
+<title>lens_core · &lt;storage::json::Value as std::convert::From&lt;&amp;storage::json::Value&gt;&gt;::from
+1 sites · exact
+crates/lens-core/src/storage/json.rs:45 · 3 expressions</title>
+<rect x="165.6524" y="183.2219" width="9.0623" height="6.5802" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.184"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a183877725083e40e" data-status="exact" data-value="0">
+<title>lens_core · &lt;storage::json::Value as std::default::Default&gt;::default
+0 sites · exact
+crates/lens-core/src/storage/json.rs:8 · 2 expressions</title>
+<rect x="165.6524" y="189.8021" width="9.0623" height="4.3868" fill="#69d2df" stroke="#0d1b25" stroke-width="0.790"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ac41d0e22c7145a9b" data-status="exact" data-value="110">
+<title>lens_core · query::ranking::&lt;impl query::QueryEngine&lt;&apos;_&gt;&gt;::rank
+110 sites · exact
+crates/lens-core/src/query/ranking.rs:262 · 476 expressions</title>
+<rect x="0.0000" y="194.1890" width="77.5786" height="121.9621" fill="#ffac6a" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="38.789" y="251.210" font-weight="bold" font-size="11">rank</text><text x="38.789" y="266.170" font-size="10">110</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85a786806c0adfdb275" data-status="exact" data-value="29">
+<title>lens_core · query::ranking::Row::finalize
+29 sites · exact
+crates/lens-core/src/query/ranking.rs:203 · 128 expressions</title>
+<rect x="77.5786" y="194.1890" width="57.2969" height="44.4056" fill="#e8ecb3" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="106.227" y="212.432" font-weight="bold" font-size="11">fina…</text><text x="106.227" y="227.392" font-size="10">29</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85a839b6362d040e3ed" data-status="exact" data-value="17">
+<title>lens_core · query::ranking::Normalizer::&lt;&apos;_&gt;::apply
+17 sites · exact
+crates/lens-core/src/query/ranking.rs:237 · 89 expressions</title>
+<rect x="134.8755" y="194.1890" width="39.8393" height="44.4056" fill="#cae6bd" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aa3e283cbd4c008be" data-status="exact" data-value="14">
+<title>lens_core · query::ranking::Blend::new
+14 sites · exact
+crates/lens-core/src/query/ranking.rs:103 · 55 expressions</title>
+<rect x="77.5786" y="238.5946" width="26.9111" height="40.6248" fill="#c1e4c1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aa652c0511508faa4" data-status="exact" data-value="7">
+<title>lens_core · query::ranking::Scale::apply
+7 sites · exact
+crates/lens-core/src/query/ranking.rs:81 · 50 expressions</title>
+<rect x="77.5786" y="279.2194" width="26.9111" height="36.9316" fill="#a7dfc9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a9aed67f2c4d90d1c" data-status="exact" data-value="11">
+<title>lens_core · query::ranking::Query::inputs
+11 sites · exact
+crates/lens-core/src/query/ranking.rs:155 · 45 expressions</title>
+<rect x="104.4896" y="238.5946" width="27.0097" height="33.1172" fill="#b7e2c4" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a507aa85655c0d032" data-status="exact" data-value="10">
+<title>lens_core · &lt;query::ranking::Scale as std::str::FromStr&gt;::from_str
+10 sites · exact
+crates/lens-core/src/query/ranking.rs:61 · 36 expressions</title>
+<rect x="131.4993" y="238.5946" width="21.6077" height="33.1172" fill="#b3e1c5" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a54360ed208f799be" data-status="exact" data-value="10">
+<title>lens_core · &lt;query::ranking::Scope as std::str::FromStr&gt;::from_str
+10 sites · exact
+crates/lens-core/src/query/ranking.rs:20 · 36 expressions</title>
+<rect x="153.1070" y="238.5946" width="21.6077" height="33.1172" fill="#b3e1c5" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ab78e52106af11291" data-status="exact" data-value="0">
+<title>lens_core · query::ranking::Scope::group
+0 sites · exact
+crates/lens-core/src/query/ranking.rs:40 · 29 expressions</title>
+<rect x="104.4896" y="271.7118" width="24.6011" height="23.4316" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a4cb3d830f366a037" data-status="exact" data-value="4">
+<title>lens_core · query::ranking::Input::record
+4 sites · exact
+crates/lens-core/src/query/ranking.rs:185 · 26 expressions</title>
+<rect x="104.4896" y="295.1434" width="24.6011" height="21.0076" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ac80cf28f2087121" data-status="exact" data-value="6">
+<title>lens_core · query::ranking::Query::new
+6 sites · exact
+crates/lens-core/src/query/ranking.rs:139 · 18 expressions</title>
+<rect x="129.0908" y="271.7118" width="14.7607" height="24.2396" fill="#a3decb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a67640c0c09c62b65" data-status="exact" data-value="6">
+<title>lens_core · query::ranking::Blend::record
+6 sites · exact
+crates/lens-core/src/query/ranking.rs:114 · 15 expressions</title>
+<rect x="129.0908" y="295.9514" width="14.7607" height="20.1997" fill="#a3decb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ab3daa8f83cb1c24b" data-status="exact" data-value="2">
+<title>lens_core · query::ranking::Input::score
+2 sites · exact
+crates/lens-core/src/query/ranking.rs:180 · 11 expressions</title>
+<rect x="143.8515" y="271.7118" width="16.1665" height="13.5250" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a57a34df8ce55ebc9" data-status="exact" data-value="2">
+<title>lens_core · &lt;query::ranking::Scope as std::cmp::PartialEq&gt;::eq
+2 sites · exact
+crates/lens-core/src/query/ranking.rs:10 · 10 expressions</title>
+<rect x="160.0179" y="271.7118" width="14.6968" height="13.5250" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a5ae0acdecb901ed9" data-status="exact" data-value="2">
+<title>lens_core · &lt;query::ranking::Scale as std::cmp::PartialEq&gt;::eq
+2 sites · exact
+crates/lens-core/src/query/ranking.rs:50 · 10 expressions</title>
+<rect x="143.8515" y="285.2368" width="17.1463" height="11.5928" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a575f4e27c461f3d1" data-status="exact" data-value="0">
+<title>lens_core · query::ranking::Query::for_target
+0 sites · exact
+crates/lens-core/src/query/ranking.rs:145 · 8 expressions</title>
+<rect x="160.9977" y="285.2368" width="13.7170" height="11.5928" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a2e752855f3d34c58" data-status="exact" data-value="0">
+<title>lens_core · query::ranking::Scale::label
+0 sites · exact
+crates/lens-core/src/query/ranking.rs:73 · 7 expressions</title>
+<rect x="143.8515" y="296.8296" width="14.4029" height="9.6607" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85af680ffc7189601d4" data-status="exact" data-value="0">
+<title>lens_core · query::ranking::Scope::label
+0 sites · exact
+crates/lens-core/src/query/ranking.rs:32 · 7 expressions</title>
+<rect x="143.8515" y="306.4903" width="14.4029" height="9.6607" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a79fe630a13aa75f4" data-status="exact" data-value="2">
+<title>lens_core · query::ranking::Query::blend
+2 sites · exact
+crates/lens-core/src/query/ranking.rs:142 · 6 expressions</title>
+<rect x="158.2543" y="296.8296" width="10.9736" height="10.8683" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a4552184380ce2758" data-status="exact" data-value="0">
+<title>lens_core · &lt;query::ranking::Scope as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-core/src/query/ranking.rs:10 · 3 expressions</title>
+<rect x="169.2279" y="296.8296" width="5.4868" height="10.8683" fill="#69d2df" stroke="#0d1b25" stroke-width="0.988"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a74bb5d72706a2fc8" data-status="exact" data-value="0">
+<title>lens_core · &lt;query::ranking::Scale as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-core/src/query/ranking.rs:50 · 3 expressions</title>
+<rect x="158.2543" y="307.6979" width="7.0545" height="8.4531" fill="#69d2df" stroke="#0d1b25" stroke-width="1.270"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a81cafd7bf32fa44f" data-status="exact" data-value="0">
+<title>lens_core · &lt;query::ranking::Scale as std::default::Default&gt;::default
+0 sites · exact
+crates/lens-core/src/query/ranking.rs:50 · 2 expressions</title>
+<rect x="165.3088" y="307.6979" width="4.7030" height="8.4531" fill="#69d2df" stroke="#0d1b25" stroke-width="0.847"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a33bb2c8b6cb8534a" data-status="exact" data-value="0">
+<title>lens_core · &lt;query::ranking::Scope as std::cmp::Eq&gt;::assert_receiver_is_total_eq
+0 sites · exact
+crates/lens-core/src/query/ranking.rs:10 · 1 expressions</title>
+<rect x="170.0118" y="307.6979" width="4.7030" height="4.2266" fill="#69d2df" stroke="#0d1b25" stroke-width="0.761"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ab11c8d4930f72fc0" data-status="exact" data-value="0">
+<title>lens_core · &lt;query::ranking::Scale as std::cmp::Eq&gt;::assert_receiver_is_total_eq
+0 sites · exact
+crates/lens-core/src/query/ranking.rs:50 · 1 expressions</title>
+<rect x="170.0118" y="311.9245" width="4.7030" height="4.2266" fill="#69d2df" stroke="#0d1b25" stroke-width="0.761"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ac10ecc48712bcbef" data-status="exact" data-value="78">
+<title>lens_core · storage::definition
+78 sites · exact
+crates/lens-core/src/storage/mod.rs:114 · 293 expressions</title>
+<rect x="174.7147" y="34.0000" width="86.5521" height="67.2899" fill="#ffc884" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="217.991" y="63.685" font-weight="bold" font-size="11">definition</text><text x="217.991" y="78.645" font-size="10">78</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85a60020e20c2255ff7" data-status="exact" data-value="29">
+<title>lens_core · storage::&lt;impl model::Report&gt;::decode
+29 sites · exact
+crates/lens-core/src/storage/mod.rs:169 · 111 expressions</title>
+<rect x="261.2668" y="34.0000" width="32.7894" height="67.2899" fill="#e8ecb3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ae56b72210a606cd8" data-status="exact" data-value="24">
+<title>lens_core · storage::event
+24 sites · exact
+crates/lens-core/src/storage/mod.rs:79 · 101 expressions</title>
+<rect x="174.7147" y="101.2899" width="43.8032" height="45.8326" fill="#dceab7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a6521f81eb74d6615" data-status="exact" data-value="22">
+<title>lens_core · storage::call
+22 sites · exact
+crates/lens-core/src/storage/mod.rs:49 · 95 expressions</title>
+<rect x="174.7147" y="147.1225" width="43.8032" height="43.1099" fill="#d7e9b9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a49fef9b3a95ec46c" data-status="exact" data-value="16">
+<title>lens_core · storage::&lt;impl model::Report&gt;::load
+16 sites · exact
+crates/lens-core/src/storage/mod.rs:162 · 57 expressions</title>
+<rect x="218.5180" y="101.2899" width="38.1033" height="29.7352" fill="#c7e5be" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ad9d0c3cfcf48e5db" data-status="exact" data-value="13">
+<title>lens_core · storage::site
+13 sites · exact
+crates/lens-core/src/storage/mod.rs:36 · 56 expressions</title>
+<rect x="256.6213" y="101.2899" width="37.4349" height="29.7352" fill="#bee4c2" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a849cbc46d0b07458" data-status="exact" data-value="14">
+<title>lens_core · storage::field
+14 sites · exact
+crates/lens-core/src/storage/mod.rs:70 · 53 expressions</title>
+<rect x="218.5180" y="131.0251" width="32.2296" height="32.6874" fill="#c1e4c1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a40a12db499db7e85" data-status="exact" data-value="12">
+<title>lens_core · storage::id
+12 sites · exact
+crates/lens-core/src/storage/mod.rs:24 · 43 expressions</title>
+<rect x="218.5180" y="163.7125" width="32.2296" height="26.5199" fill="#bae3c3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ad5fae16323401ea1" data-status="exact" data-value="12">
+<title>lens_core · storage::instance
+12 sites · exact
+crates/lens-core/src/storage/mod.rs:106 · 42 expressions</title>
+<rect x="250.7476" y="131.0251" width="23.0248" height="36.2587" fill="#bae3c3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a3274e1c554c2369" data-status="exact" data-value="10">
+<title>lens_core · storage::clone_site
+10 sites · exact
+crates/lens-core/src/storage/mod.rs:95 · 37 expressions</title>
+<rect x="273.7724" y="131.0251" width="20.2838" height="36.2587" fill="#b3e1c5" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85adfad2b092e644d9f" data-status="exact" data-value="5">
+<title>lens_core · storage::optional_number
+5 sites · exact
+crates/lens-core/src/storage/mod.rs:16 · 17 expressions</title>
+<rect x="250.7476" y="167.2838" width="14.7249" height="22.9486" fill="#9eddcd" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85af51f4451df2c3554" data-status="exact" data-value="6">
+<title>lens_core · storage::optional_text
+6 sites · exact
+crates/lens-core/src/storage/mod.rs:8 · 17 expressions</title>
+<rect x="265.4725" y="167.2838" width="14.7249" height="22.9486" fill="#a3decb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a1dccbcbcc7666934" data-status="exact" data-value="6">
+<title>lens_core · storage::decode_rows
+6 sites · exact
+crates/lens-core/src/storage/mod.rs:32 · 16 expressions</title>
+<rect x="280.1974" y="167.2838" width="13.8587" height="22.9486" fill="#a3decb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a507c978fa562d0cf" data-status="exact" data-value="48">
+<title>lens_core · analysis::Workspace::resolve_where
+48 sites · exact
+crates/lens-core/src/analysis.rs:99 · 170 expressions</title>
+<rect x="174.7147" y="190.2324" width="66.0848" height="51.1336" fill="#ffe8a2" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="207.757" y="211.839" font-weight="bold" font-size="11">resol…</text><text x="207.757" y="226.799" font-size="10">48</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85a81d328a5654bff6f" data-status="exact" data-value="26">
+<title>lens_core · analysis::Workspace::shared
+26 sites · exact
+crates/lens-core/src/analysis.rs:159 · 137 expressions</title>
+<rect x="240.7996" y="190.2324" width="53.2566" height="51.1336" fill="#e1ebb5" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="267.428" y="211.839" font-weight="bold" font-size="11">sha…</text><text x="267.428" y="226.799" font-size="10">26</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85ad4c9c3cb9aa95ec3" data-status="exact" data-value="25">
+<title>lens_core · analysis::Workspace::population
+25 sites · exact
+crates/lens-core/src/analysis.rs:196 · 131 expressions</title>
+<rect x="174.7147" y="241.3660" width="69.3722" height="37.5358" fill="#deeab6" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="209.401" y="256.174" font-weight="bold" font-size="11">popula…</text><text x="209.401" y="271.134" font-size="10">25</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85aaab97d3786bfb940" data-status="exact" data-value="33">
+<title>lens_core · analysis::Workspace::new
+33 sites · exact
+crates/lens-core/src/analysis.rs:48 · 130 expressions</title>
+<rect x="174.7147" y="278.9018" width="69.3722" height="37.2492" fill="#f0eeb0" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="209.401" y="293.566" font-weight="bold" font-size="11">new</text><text x="209.401" y="308.526" font-size="10">33</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85aa42434a780989aae" data-status="exact" data-value="7">
+<title>lens_core · analysis::Population::&lt;&apos;_&gt;::path
+7 sites · exact
+crates/lens-core/src/analysis.rs:258 · 33 expressions</title>
+<rect x="244.0869" y="241.3660" width="27.9489" height="23.4698" fill="#a7dfc9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85af2477c650cca638e" data-status="exact" data-value="6">
+<title>lens_core · analysis::Population::&lt;&apos;_&gt;::coverage
+6 sites · exact
+crates/lens-core/src/analysis.rs:253 · 26 expressions</title>
+<rect x="272.0358" y="241.3660" width="22.0203" height="23.4698" fill="#a3decb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85abe0b4186da4f72dc" data-status="exact" data-value="4">
+<title>lens_core · analysis::Workspace::callers
+4 sites · exact
+crates/lens-core/src/analysis.rs:147 · 24 expressions</title>
+<rect x="244.0869" y="264.8358" width="27.8898" height="17.1051" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aac08e505391e046f" data-status="exact" data-value="2">
+<title>lens_core · &lt;analysis::Depth as std::cmp::PartialEq&gt;::eq
+2 sites · exact
+crates/lens-core/src/analysis.rs:4 · 19 expressions</title>
+<rect x="271.9767" y="264.8358" width="22.0794" height="17.1051" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a2268979649b10374" data-status="exact" data-value="3">
+<title>lens_core · &lt;analysis::Depth as std::fmt::Debug&gt;::fmt
+3 sites · exact
+crates/lens-core/src/analysis.rs:4 · 17 expressions</title>
+<rect x="244.0869" y="281.9409" width="18.0122" height="18.7604" fill="#92dad1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aecdbdab15ee81985" data-status="exact" data-value="4">
+<title>lens_core · analysis::Workspace::target
+4 sites · exact
+crates/lens-core/src/analysis.rs:91 · 14 expressions</title>
+<rect x="244.0869" y="300.7013" width="18.0122" height="15.4498" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a3def061c893e49a3" data-status="exact" data-value="2">
+<title>lens_core · analysis::Workspace::get
+2 sites · exact
+crates/lens-core/src/analysis.rs:87 · 13 expressions</title>
+<rect x="262.0991" y="281.9409" width="18.8837" height="13.6841" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a3efcf8f07d563155" data-status="exact" data-value="3">
+<title>lens_core · analysis::Depth::value
+3 sites · exact
+crates/lens-core/src/analysis.rs:13 · 9 expressions</title>
+<rect x="280.9828" y="281.9409" width="13.0733" height="13.6841" fill="#92dad1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aad3caec3bbacf30f" data-status="exact" data-value="0">
+<title>lens_core · analysis::Depth::expands
+0 sites · exact
+crates/lens-core/src/analysis.rs:21 · 8 expressions</title>
+<rect x="262.0991" y="295.6249" width="14.5259" height="10.9473" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a175b3f67d37d07b3" data-status="exact" data-value="1">
+<title>lens_core · analysis::Workspace::resolve
+1 sites · exact
+crates/lens-core/src/analysis.rs:95 · 7 expressions</title>
+<rect x="262.0991" y="306.5722" width="14.5259" height="9.5788" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a18d325bc70b07685" data-status="exact" data-value="1">
+<title>lens_core · &lt;analysis::FieldIndex as std::default::Default&gt;::default
+1 sites · exact
+crates/lens-core/src/analysis.rs:35 · 4 expressions</title>
+<rect x="276.6250" y="295.6249" width="8.7156" height="9.1227" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a54c398da08bb24cd" data-status="exact" data-value="1">
+<title>lens_core · &lt;analysis::CallGraph as std::default::Default&gt;::default
+1 sites · exact
+crates/lens-core/src/analysis.rs:30 · 4 expressions</title>
+<rect x="285.3406" y="295.6249" width="8.7156" height="9.1227" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a60705435362837cd" data-status="exact" data-value="0">
+<title>lens_core · analysis::Workspace::report
+0 sites · exact
+crates/lens-core/src/analysis.rs:83 · 4 expressions</title>
+<rect x="276.6250" y="304.7476" width="6.9725" height="11.4034" fill="#69d2df" stroke="#0d1b25" stroke-width="1.255"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a3f060ac1c0c77a6c" data-status="exact" data-value="0">
+<title>lens_core · &lt;analysis::Depth as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-core/src/analysis.rs:4 · 3 expressions</title>
+<rect x="283.5975" y="304.7476" width="10.4587" height="5.7017" fill="#69d2df" stroke="#0d1b25" stroke-width="1.026"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ad0f604faf3f8e8d6" data-status="exact" data-value="0">
+<title>lens_core · &lt;analysis::Depth as std::default::Default&gt;::default
+0 sites · exact
+crates/lens-core/src/analysis.rs:4 · 2 expressions</title>
+<rect x="283.5975" y="310.4493" width="6.9725" height="5.7017" fill="#69d2df" stroke="#0d1b25" stroke-width="1.026"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a330467d1d76bd53d" data-status="exact" data-value="0">
+<title>lens_core · &lt;analysis::Depth as std::cmp::Eq&gt;::assert_receiver_is_total_eq
+0 sites · exact
+crates/lens-core/src/analysis.rs:4 · 1 expressions</title>
+<rect x="290.5699" y="310.4493" width="3.4862" height="5.7017" fill="#69d2df" stroke="#0d1b25" stroke-width="0.628"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aec8f02bfc3ef0279" data-status="exact" data-value="37">
+<title>lens_core · layout::treemap::Treemap::&lt;&apos;a&gt;::series
+37 sites · exact
+crates/lens-core/src/layout/treemap.rs:160 · 192 expressions</title>
+<rect x="294.0562" y="34.0000" width="70.8372" height="53.8765" fill="#f8f0ad" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="329.475" y="56.978" font-weight="bold" font-size="11">series</text><text x="329.475" y="71.938" font-size="10">37</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85a8a1b7cd6890ba2e5" data-status="exact" data-value="10">
+<title>lens_core · layout::treemap::Rect::squarify
+10 sites · exact
+crates/lens-core/src/layout/treemap.rs:251 · 185 expressions</title>
+<rect x="294.0562" y="87.8765" width="70.8372" height="51.9122" fill="#b3e1c5" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="329.475" y="109.873" font-weight="bold" font-size="11">squarify</text><text x="329.475" y="124.833" font-size="10">10</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85aadeada635cc4b7d5" data-status="exact" data-value="31">
+<title>lens_core · layout::treemap::Treemap::&lt;&apos;a&gt;::fit_with_crates
+31 sites · exact
+crates/lens-core/src/layout/treemap.rs:86 · 145 expressions</title>
+<rect x="364.8934" y="34.0000" width="67.4551" height="42.7280" fill="#ecedb2" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="398.621" y="51.404" font-weight="bold" font-size="11">fit_w…</text><text x="398.621" y="66.364" font-size="10">31</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85a3f80198936b3daa" data-status="exact" data-value="20">
+<title>lens_core · layout::treemap::Node::&lt;&apos;a&gt;::group
+20 sites · exact
+crates/lens-core/src/layout/treemap.rs:226 · 65 expressions</title>
+<rect x="364.8934" y="76.7280" width="38.1405" height="33.8756" fill="#d2e8bb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a4c412f93b40ac76" data-status="exact" data-value="8">
+<title>lens_core · layout::treemap::Treemap::&lt;&apos;a&gt;::partition
+8 sites · exact
+crates/lens-core/src/layout/treemap.rs:142 · 56 expressions</title>
+<rect x="364.8934" y="110.6036" width="38.1405" height="29.1851" fill="#abe0c8" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aa68864edf42fdcca" data-status="exact" data-value="5">
+<title>lens_core · layout::treemap::Series::unit
+5 sites · exact
+crates/lens-core/src/layout/treemap.rs:62 · 31 expressions</title>
+<rect x="403.0339" y="76.7280" width="29.3146" height="21.0202" fill="#9eddcd" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85abe076812c051662" data-status="exact" data-value="1">
+<title>lens_core · &lt;layout::treemap::Rect as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/layout/treemap.rs:11 · 22 expressions</title>
+<rect x="403.0339" y="97.7482" width="29.3146" height="14.9176" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ae575b39348d086ff" data-status="exact" data-value="1">
+<title>lens_core · layout::treemap::Rect::valid_size
+1 sites · exact
+crates/lens-core/src/layout/treemap.rs:247 · 17 expressions</title>
+<rect x="403.0339" y="112.6658" width="20.5202" height="16.4675" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a8aee2e90df158e7b" data-status="exact" data-value="2">
+<title>lens_core · layout::treemap::Treemap::&lt;&apos;a&gt;::fit
+2 sites · exact
+crates/lens-core/src/layout/treemap.rs:77 · 11 expressions</title>
+<rect x="403.0339" y="129.1333" width="20.5202" height="10.6554" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a33d92df66570f7eb" data-status="exact" data-value="1">
+<title>lens_core · layout::treemap::Treemap::&lt;&apos;a&gt;::with_locality
+1 sites · exact
+crates/lens-core/src/layout/treemap.rs:72 · 9 expressions</title>
+<rect x="423.5541" y="112.6658" width="8.7944" height="20.3421" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a51f06be50a902212" data-status="exact" data-value="0">
+<title>lens_core · &lt;layout::treemap::Rect as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-core/src/layout/treemap.rs:11 · 3 expressions</title>
+<rect x="423.5541" y="133.0080" width="8.7944" height="6.7807" fill="#69d2df" stroke="#0d1b25" stroke-width="1.221"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a18b636e8d768940f" data-status="exact" data-value="22">
+<title>lens_core · metrics::Reducer::&lt;&apos;a&gt;::finish
+22 sites · exact
+crates/lens-core/src/metrics/mod.rs:126 · 194 expressions</title>
+<rect x="294.0562" y="139.7887" width="43.4825" height="88.6843" fill="#d7e9b9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a67523bbb3e4b900d" data-status="exact" data-value="19">
+<title>lens_core · metrics::Reducer::&lt;&apos;a&gt;::push
+19 sites · exact
+crates/lens-core/src/metrics/mod.rs:81 · 109 expressions</title>
+<rect x="337.5387" y="139.7887" width="39.6722" height="54.6135" fill="#cfe7bb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ae2fae4345bb5f5c2" data-status="exact" data-value="13">
+<title>lens_core · metrics::Measurement::record
+13 sites · exact
+crates/lens-core/src/metrics/mod.rs:52 · 68 expressions</title>
+<rect x="337.5387" y="194.4021" width="39.6722" height="34.0708" fill="#bee4c2" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aa05cd77617c3282d" data-status="exact" data-value="11">
+<title>lens_core · metrics::MetricEngine::&lt;&apos;a&gt;::evaluate
+11 sites · exact
+crates/lens-core/src/metrics/mod.rs:215 · 54 expressions</title>
+<rect x="377.2109" y="139.7887" width="30.3820" height="35.3295" fill="#b7e2c4" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ab4b506f5cb71e79b" data-status="exact" data-value="1">
+<title>lens_core · &lt;metrics::Measurement as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/metrics/mod.rs:36 · 44 expressions</title>
+<rect x="407.5928" y="139.7887" width="24.7557" height="35.3295" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a77c047fef8a0d7d2" data-status="exact" data-value="4">
+<title>lens_core · metrics::MetricEngine::&lt;&apos;a&gt;::contribute
+4 sites · exact
+crates/lens-core/src/metrics/mod.rs:240 · 28 expressions</title>
+<rect x="377.2109" y="175.1182" width="19.3727" height="28.7295" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a3af5d10af479add6" data-status="exact" data-value="5">
+<title>lens_core · metrics::Reducer::&lt;&apos;a&gt;::push_distinct
+5 sites · exact
+crates/lens-core/src/metrics/mod.rs:113 · 24 expressions</title>
+<rect x="377.2109" y="203.8477" width="19.3727" height="24.6253" fill="#9eddcd" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a2c11ce876880c4b0" data-status="exact" data-value="3">
+<title>lens_core · &lt;metrics::Status as std::cmp::PartialOrd&gt;::partial_cmp
+3 sites · exact
+crates/lens-core/src/metrics/mod.rs:17 · 13 expressions</title>
+<rect x="396.5836" y="175.1182" width="17.8825" height="14.4502" fill="#92dad1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a661939bfc60a8057" data-status="exact" data-value="3">
+<title>lens_core · &lt;metrics::Status as std::cmp::Ord&gt;::cmp
+3 sites · exact
+crates/lens-core/src/metrics/mod.rs:17 · 13 expressions</title>
+<rect x="414.4660" y="175.1182" width="17.8825" height="14.4502" fill="#92dad1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a40ba1e467afb4624" data-status="exact" data-value="1">
+<title>lens_core · &lt;metrics::Status as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/metrics/mod.rs:17 · 10 expressions</title>
+<rect x="396.5836" y="189.5684" width="12.3327" height="16.1176" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a51c5f23aa9afe2b8" data-status="exact" data-value="2">
+<title>lens_core · &lt;metrics::Status as std::cmp::PartialEq&gt;::eq
+2 sites · exact
+crates/lens-core/src/metrics/mod.rs:17 · 10 expressions</title>
+<rect x="408.9163" y="189.5684" width="12.3327" height="16.1176" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a831913d46c0ecbe7" data-status="exact" data-value="2">
+<title>lens_core · metrics::Measurement::scalar
+2 sites · exact
+crates/lens-core/src/metrics/mod.rs:49 · 9 expressions</title>
+<rect x="421.2490" y="189.5684" width="11.0995" height="16.1176" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ad143e92f4369e75c" data-status="exact" data-value="2">
+<title>lens_core · metrics::MetricEngine::&lt;&apos;a&gt;::measure
+2 sites · exact
+crates/lens-core/src/metrics/mod.rs:203 · 9 expressions</title>
+<rect x="396.5836" y="205.6860" width="13.9571" height="12.8176" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ac141ff9c07ec309d" data-status="exact" data-value="0">
+<title>lens_core · metrics::Status::label
+0 sites · exact
+crates/lens-core/src/metrics/mod.rs:26 · 7 expressions</title>
+<rect x="396.5836" y="218.5036" width="13.9571" height="9.9693" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a6eacbd531b06f050" data-status="exact" data-value="1">
+<title>lens_core · metrics::MetricEngine::&lt;&apos;a&gt;::explain
+1 sites · exact
+crates/lens-core/src/metrics/mod.rs:207 · 6 expressions</title>
+<rect x="410.5406" y="205.6860" width="11.8952" height="10.0262" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a9e1273af07e3d957" data-status="exact" data-value="1">
+<title>lens_core · metrics::MetricEngine::&lt;&apos;a&gt;::new
+1 sites · exact
+crates/lens-core/src/metrics/mod.rs:188 · 5 expressions</title>
+<rect x="422.4358" y="205.6860" width="9.9127" height="10.0262" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85afb42e41bfea19db0" data-status="exact" data-value="0">
+<title>lens_core · metrics::MetricEngine::&lt;&apos;a&gt;::with_locality
+0 sites · exact
+crates/lens-core/src/metrics/mod.rs:195 · 4 expressions</title>
+<rect x="410.5406" y="215.7122" width="10.9039" height="7.2918" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a44553fe79f115c92" data-status="exact" data-value="0">
+<title>lens_core · &lt;metrics::MetricEngine&lt;&apos;a&gt; as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-core/src/metrics/mod.rs:181 · 3 expressions</title>
+<rect x="410.5406" y="223.0041" width="10.9039" height="5.4689" fill="#69d2df" stroke="#0d1b25" stroke-width="0.984"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a5679eb9381f3ed25" data-status="exact" data-value="0">
+<title>lens_core · &lt;metrics::Status as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-core/src/metrics/mod.rs:17 · 3 expressions</title>
+<rect x="421.4446" y="215.7122" width="10.9039" height="5.4689" fill="#69d2df" stroke="#0d1b25" stroke-width="0.984"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a7e806ea83a6f64c7" data-status="exact" data-value="0">
+<title>lens_core · metrics::MetricEngine::&lt;&apos;a&gt;::locality
+0 sites · exact
+crates/lens-core/src/metrics/mod.rs:199 · 3 expressions</title>
+<rect x="421.4446" y="221.1811" width="8.1780" height="7.2918" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a7076f796935cc529" data-status="exact" data-value="0">
+<title>lens_core · &lt;metrics::Status as std::cmp::Eq&gt;::assert_receiver_is_total_eq
+0 sites · exact
+crates/lens-core/src/metrics/mod.rs:17 · 1 expressions</title>
+<rect x="429.6225" y="221.1811" width="2.7260" height="7.2918" fill="#69d2df" stroke="#0d1b25" stroke-width="0.491"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ad2e7541029143efe" data-status="exact" data-value="79">
+<title>lens_core · query::QueryEngine::&lt;&apos;a&gt;::summary
+79 sites · exact
+crates/lens-core/src/query/mod.rs:37 · 229 expressions</title>
+<rect x="294.0562" y="228.4729" width="51.9163" height="87.6781" fill="#ffc783" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="320.014" y="268.352" font-weight="bold" font-size="11">sum…</text><text x="320.014" y="283.312" font-size="10">79</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85af2a023d66dc72833" data-status="exact" data-value="35">
+<title>lens_core · query::QueryEngine::&lt;&apos;a&gt;::inspect
+35 sites · exact
+crates/lens-core/src/query/mod.rs:68 · 115 expressions</title>
+<rect x="345.9725" y="228.4729" width="48.6924" height="46.9458" fill="#f4efaf" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="370.319" y="247.986" font-weight="bold" font-size="11">ins…</text><text x="370.319" y="262.946" font-size="10">35</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85a597b5d6e7da1dd96" data-status="exact" data-value="22">
+<title>lens_core · query::QueryEngine::&lt;&apos;a&gt;::explain
+22 sites · exact
+crates/lens-core/src/query/mod.rs:87 · 89 expressions</title>
+<rect x="394.6648" y="228.4729" width="37.6837" height="46.9458" fill="#d7e9b9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85add8d14bf5a004cd7" data-status="exact" data-value="20">
+<title>lens_core · query::QueryEngine::&lt;&apos;a&gt;::calls
+20 sites · exact
+crates/lens-core/src/query/mod.rs:103 · 85 expressions</title>
+<rect x="345.9725" y="275.4187" width="41.4800" height="40.7324" fill="#d2e8bb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85af2a5aa9b28f1cb19" data-status="exact" data-value="22">
+<title>lens_core · query::QueryEngine::&lt;&apos;a&gt;::shared
+22 sites · exact
+crates/lens-core/src/query/mod.rs:131 · 77 expressions</title>
+<rect x="387.4525" y="275.4187" width="37.5760" height="40.7324" fill="#d7e9b9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a54419e2147357060" data-status="exact" data-value="1">
+<title>lens_core · query::QueryEngine::&lt;&apos;a&gt;::with_locality
+1 sites · exact
+crates/lens-core/src/query/mod.rs:32 · 9 expressions</title>
+<rect x="425.0285" y="275.4187" width="7.3200" height="24.4394" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85afe58abe1caf43534" data-status="exact" data-value="1">
+<title>lens_core · query::QueryEngine::&lt;&apos;a&gt;::new
+1 sites · exact
+crates/lens-core/src/query/mod.rs:25 · 6 expressions</title>
+<rect x="425.0285" y="299.8581" width="7.3200" height="16.2929" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a928b745a78f7d4a" data-status="exact" data-value="1">
+<title>lens_core · &lt;model::Definition as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/model.rs:144 · 80 expressions</title>
+<rect x="432.3485" y="34.0000" width="41.5313" height="38.2890" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a326439ad64e5a122" data-status="exact" data-value="7">
+<title>lens_core · model::Event::record
+7 sites · exact
+crates/lens-core/src/model.rs:98 · 50 expressions</title>
+<rect x="473.8798" y="34.0000" width="25.9571" height="38.2890" fill="#a7dfc9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ab6ee8e34c921819" data-status="exact" data-value="13">
+<title>lens_core · model::CallSite::record
+13 sites · exact
+crates/lens-core/src/model.rs:61 · 45 expressions</title>
+<rect x="499.8369" y="34.0000" width="23.3614" height="38.2890" fill="#bee4c2" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aac0c8e5895b6d1a9" data-status="exact" data-value="8">
+<title>lens_core · model::Definition::identity
+8 sites · exact
+crates/lens-core/src/model.rs:170 · 41 expressions</title>
+<rect x="432.3485" y="72.2890" width="26.3231" height="30.9604" fill="#abe0c8" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85acc724df30c1a738" data-status="exact" data-value="1">
+<title>lens_core · &lt;model::CallSite as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/model.rs:50 · 36 expressions</title>
+<rect x="432.3485" y="103.2494" width="26.3231" height="27.1847" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85acdc10401995dbb1b" data-status="exact" data-value="1">
+<title>lens_core · &lt;model::Event as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/model.rs:87 · 36 expressions</title>
+<rect x="432.3485" y="130.4341" width="26.3231" height="27.1847" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ad95fc6fb6d88c04e" data-status="exact" data-value="8">
+<title>lens_core · model::Field::record
+8 sites · exact
+crates/lens-core/src/model.rs:81 · 33 expressions</title>
+<rect x="458.6716" y="72.2890" width="27.6543" height="23.7198" fill="#abe0c8" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a24226d2314324b31" data-status="exact" data-value="1">
+<title>lens_core · &lt;model::Field as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/model.rs:72 · 22 expressions</title>
+<rect x="486.3259" y="72.2890" width="18.4362" height="23.7198" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a58ebd9e22a5c4d28" data-status="exact" data-value="4">
+<title>lens_core · model::Instance::record
+4 sites · exact
+crates/lens-core/src/model.rs:139 · 22 expressions</title>
+<rect x="504.7620" y="72.2890" width="18.4362" height="23.7198" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a63f74976897c5e6f" data-status="exact" data-value="4">
+<title>lens_core · model::Site::record
+4 sites · exact
+crates/lens-core/src/model.rs:12 · 21 expressions</title>
+<rect x="458.6716" y="96.0088" width="18.3901" height="22.6984" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aad80cde29a478ec9" data-status="exact" data-value="1">
+<title>lens_core · &lt;model::Instance as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/model.rs:131 · 18 expressions</title>
+<rect x="458.6716" y="118.7072" width="18.3901" height="19.4558" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ae88071c97b1ef41a" data-status="exact" data-value="0">
+<title>lens_core · &lt;model::Site as std::cmp::PartialEq&gt;::eq
+0 sites · exact
+crates/lens-core/src/model.rs:4 · 18 expressions</title>
+<rect x="458.6716" y="138.1630" width="18.3901" height="19.4558" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aeae0daf6e7c6669b" data-status="exact" data-value="1">
+<title>lens_core · &lt;model::CloneSite as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/model.rs:115 · 18 expressions</title>
+<rect x="477.0617" y="96.0088" width="23.0683" height="15.5102" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aebcd1ceda8035153" data-status="exact" data-value="1">
+<title>lens_core · &lt;model::Site as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/model.rs:4 · 18 expressions</title>
+<rect x="500.1300" y="96.0088" width="23.0683" height="15.5102" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85afdbcaba4a9520386" data-status="exact" data-value="3">
+<title>lens_core · &lt;model::Site as std::clone::Clone&gt;::clone
+3 sites · exact
+crates/lens-core/src/model.rs:4 · 17 expressions</title>
+<rect x="477.0617" y="111.5190" width="20.6968" height="16.3270" fill="#92dad1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aecde7be297488bd1" data-status="exact" data-value="3">
+<title>lens_core · model::CloneSite::record
+3 sites · exact
+crates/lens-core/src/model.rs:123 · 16 expressions</title>
+<rect x="477.0617" y="127.8460" width="20.6968" height="15.3666" fill="#92dad1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a1d31f8897be74cec" data-status="exact" data-value="6">
+<title>lens_core · model::Definition::macro_counts
+6 sites · exact
+crates/lens-core/src/model.rs:179 · 15 expressions</title>
+<rect x="477.0617" y="143.2126" width="20.6968" height="14.4062" fill="#a3decb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a44966640d539f230" data-status="exact" data-value="1">
+<title>lens_core · &lt;model::Dispatch as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/model.rs:17 · 13 expressions</title>
+<rect x="497.7585" y="111.5190" width="13.7799" height="18.7524" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ab9d4478db2f87d7c" data-status="exact" data-value="0">
+<title>lens_core · model::Definition::macro_only
+0 sites · exact
+crates/lens-core/src/model.rs:166 · 11 expressions</title>
+<rect x="511.5383" y="111.5190" width="11.6599" height="18.7524" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a3ccc7220e36c629f" data-status="exact" data-value="0">
+<title>lens_core · model::Dispatch::label
+0 sites · exact
+crates/lens-core/src/model.rs:29 · 10 expressions</title>
+<rect x="497.7585" y="130.2715" width="12.7199" height="15.6270" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a4e783bfe3535575d" data-status="exact" data-value="2">
+<title>lens_core · model::Dispatch::is_dynamic
+2 sites · exact
+crates/lens-core/src/model.rs:41 · 10 expressions</title>
+<rect x="510.4783" y="130.2715" width="12.7199" height="15.6270" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a74cba79ecbb54219" data-status="exact" data-value="2">
+<title>lens_core · &lt;model::Dispatch as std::cmp::PartialEq&gt;::eq
+2 sites · exact
+crates/lens-core/src/model.rs:17 · 10 expressions</title>
+<rect x="497.7585" y="145.8985" width="16.9598" height="11.7203" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a36b610560efae980" data-status="exact" data-value="0">
+<title>lens_core · &lt;model::Dispatch as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-core/src/model.rs:17 · 3 expressions</title>
+<rect x="514.7183" y="145.8985" width="8.4799" height="7.0322" fill="#69d2df" stroke="#0d1b25" stroke-width="1.266"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a6f9ca45d4e133d07" data-status="exact" data-value="0">
+<title>lens_core · &lt;model::Site as std::cmp::Eq&gt;::assert_receiver_is_total_eq
+0 sites · exact
+crates/lens-core/src/model.rs:4 · 1 expressions</title>
+<rect x="514.7183" y="152.9307" width="4.2400" height="4.6881" fill="#69d2df" stroke="#0d1b25" stroke-width="0.763"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85af3abab403060b62d" data-status="exact" data-value="0">
+<title>lens_core · &lt;model::Dispatch as std::cmp::Eq&gt;::assert_receiver_is_total_eq
+0 sites · exact
+crates/lens-core/src/model.rs:17 · 1 expressions</title>
+<rect x="518.9582" y="152.9307" width="4.2400" height="4.6881" fill="#69d2df" stroke="#0d1b25" stroke-width="0.763"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a58b11bbd1a063133" data-status="exact" data-value="85">
+<title>lens_core · storage::merge::ReportBuilder::add
+85 sites · exact
+crates/lens-core/src/storage/merge.rs:26 · 305 expressions</title>
+<rect x="523.1982" y="34.0000" width="83.9355" height="72.2294" fill="#ffc17e" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="565.166" y="66.155" font-weight="bold" font-size="11">add</text><text x="565.166" y="81.115" font-size="10">85</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85aff9057eda6a828e6" data-status="exact" data-value="49">
+<title>lens_core · storage::merge::ReportBuilder::finish
+49 sites · exact
+crates/lens-core/src/storage/merge.rs:71 · 165 expressions</title>
+<rect x="523.1982" y="106.2294" width="63.8219" height="51.3894" fill="#ffe7a1" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="555.109" y="127.964" font-weight="bold" font-size="11">finish</text><text x="555.109" y="142.924" font-size="10">49</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85af7f210a0bd5e6342" data-status="exact" data-value="11">
+<title>lens_core · storage::merge::ReportBuilder::symbols
+11 sites · exact
+crates/lens-core/src/storage/merge.rs:13 · 42 expressions</title>
+<rect x="587.0201" y="106.2294" width="20.1136" height="41.5068" fill="#b7e2c4" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85afbaa9d78fa4d0b38" data-status="exact" data-value="4">
+<title>lens_core · &lt;storage::merge::ReportBuilder as std::default::Default&gt;::default
+4 sites · exact
+crates/lens-core/src/storage/merge.rs:4 · 10 expressions</title>
+<rect x="587.0201" y="147.7362" width="20.1136" height="9.8826" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aef4409ea01aa1771" data-status="exact" data-value="65">
+<title>lens_core · layout::MapSnapshot::&lt;&apos;a&gt;::leaf
+65 sites · exact
+crates/lens-core/src/layout.rs:33 · 226 expressions</title>
+<rect x="432.3485" y="157.6188" width="74.7288" height="60.1146" fill="#ffd590" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="469.713" y="183.716" font-weight="bold" font-size="11">leaf</text><text x="469.713" y="198.676" font-size="10">65</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85aec2c0e5f6b66bc18" data-status="exact" data-value="20">
+<title>lens_core · layout::MapSnapshot::&lt;&apos;a&gt;::record_for
+20 sites · exact
+crates/lens-core/src/layout.rs:81 · 58 expressions</title>
+<rect x="432.3485" y="217.7334" width="46.6051" height="24.7374" fill="#d2e8bb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ade200aeb9f05834a" data-status="exact" data-value="0">
+<title>lens_core · layout::hierarchy
+0 sites · exact
+crates/lens-core/src/layout.rs:11 · 12 expressions</title>
+<rect x="478.9536" y="217.7334" width="16.8742" height="14.1357" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a6c19183a9d7135da" data-status="exact" data-value="1">
+<title>lens_core · layout::MapSnapshot::&lt;&apos;a&gt;::with_locality
+1 sites · exact
+crates/lens-core/src/layout.rs:28 · 9 expressions</title>
+<rect x="478.9536" y="231.8690" width="16.8742" height="10.6018" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aa048dd8a6f6a49c3" data-status="exact" data-value="2">
+<title>lens_core · layout::MapSnapshot::&lt;&apos;a&gt;::record
+2 sites · exact
+crates/lens-core/src/layout.rs:77 · 8 expressions</title>
+<rect x="495.8278" y="217.7334" width="11.2495" height="14.1357" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ae420c445369d15a4" data-status="exact" data-value="1">
+<title>lens_core · layout::MapSnapshot::&lt;&apos;a&gt;::new
+1 sites · exact
+crates/lens-core/src/layout.rs:21 · 6 expressions</title>
+<rect x="495.8278" y="231.8690" width="11.2495" height="10.6018" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a4c9502ab165fb316" data-status="exact" data-value="14">
+<title>lens_core · metrics::catalog::Metric::describe
+14 sites · exact
+crates/lens-core/src/metrics/catalog.rs:69 · 60 expressions</title>
+<rect x="432.3485" y="242.4708" width="29.1361" height="40.9335" fill="#c1e4c1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a39fca722be360d4b" data-status="exact" data-value="1">
+<title>lens_core · &lt;metrics::catalog::Metric as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/metrics/catalog.rs:24 · 48 expressions</title>
+<rect x="432.3485" y="283.4043" width="29.1361" height="32.7468" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a2b8af3c1f1e39625" data-status="exact" data-value="8">
+<title>lens_core · metrics::catalog::Metric::get
+8 sites · exact
+crates/lens-core/src/metrics/catalog.rs:60 · 33 expressions</title>
+<rect x="461.4847" y="242.4708" width="25.0760" height="26.1587" fill="#abe0c8" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85af83aa1cf02a59727" data-status="exact" data-value="4">
+<title>lens_core · &lt;metrics::catalog::Source as std::fmt::Debug&gt;::fmt
+4 sites · exact
+crates/lens-core/src/metrics/catalog.rs:16 · 27 expressions</title>
+<rect x="486.5606" y="242.4708" width="20.5167" height="26.1587" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a1d27b1c59b4bd506" data-status="exact" data-value="2">
+<title>lens_core · metrics::catalog::Metric::for_events
+2 sites · exact
+crates/lens-core/src/metrics/catalog.rs:101 · 26 expressions</title>
+<rect x="461.4847" y="268.6294" width="29.6352" height="17.4391" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a4df3958576d0c2cd" data-status="exact" data-value="0">
+<title>lens_core · metrics::catalog::Metric::supports_rate
+0 sites · exact
+crates/lens-core/src/metrics/catalog.rs:38 · 14 expressions</title>
+<rect x="491.1199" y="268.6294" width="15.9574" height="17.4391" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85afb085b9491edb8de" data-status="exact" data-value="0">
+<title>lens_core · metrics::catalog::Metric::new
+0 sites · exact
+crates/lens-core/src/metrics/catalog.rs:82 · 12 expressions</title>
+<rect x="461.4847" y="286.0686" width="14.5368" height="16.4086" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a28aecf8d60bf6438" data-status="exact" data-value="2">
+<title>lens_core · &lt;metrics::catalog::Reduction as std::cmp::PartialEq&gt;::eq
+2 sites · exact
+crates/lens-core/src/metrics/catalog.rs:8 · 10 expressions</title>
+<rect x="461.4847" y="302.4772" width="14.5368" height="13.6739" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a7e3d01bf2e3c32d" data-status="exact" data-value="1">
+<title>lens_core · &lt;metrics::catalog::Reduction as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/metrics/catalog.rs:8 · 10 expressions</title>
+<rect x="476.0214" y="286.0686" width="14.5368" height="13.6739" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a58359334394f8533" data-status="exact" data-value="0">
+<title>lens_core · metrics::catalog::Metric::is_locality
+0 sites · exact
+crates/lens-core/src/metrics/catalog.rs:53 · 6 expressions</title>
+<rect x="476.0214" y="299.7424" width="14.5368" height="8.2043" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a91808395308753b0" data-status="exact" data-value="0">
+<title>lens_core · metrics::catalog::Metric::estimate
+0 sites · exact
+crates/lens-core/src/metrics/catalog.rs:116 · 6 expressions</title>
+<rect x="476.0214" y="307.9467" width="14.5368" height="8.2043" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ac0521d997b4509ff" data-status="exact" data-value="0">
+<title>lens_core · metrics::catalog::Metric::reduce
+0 sites · exact
+crates/lens-core/src/metrics/catalog.rs:124 · 6 expressions</title>
+<rect x="490.5582" y="286.0686" width="8.2595" height="14.4396" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85acba55eccc6b7a76e" data-status="exact" data-value="0">
+<title>lens_core · metrics::catalog::Metric::direct
+0 sites · exact
+crates/lens-core/src/metrics/catalog.rs:120 · 6 expressions</title>
+<rect x="498.8178" y="286.0686" width="8.2595" height="14.4396" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ae2c81bb80d960a6d" data-status="exact" data-value="0">
+<title>lens_core · metrics::catalog::Metric::requires_binary
+0 sites · exact
+crates/lens-core/src/metrics/catalog.rs:46 · 6 expressions</title>
+<rect x="490.5582" y="300.5082" width="7.6242" height="15.6429" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a17db2ecf570a6e13" data-status="exact" data-value="0">
+<title>lens_core · &lt;metrics::catalog::Reduction as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-core/src/metrics/catalog.rs:8 · 3 expressions</title>
+<rect x="498.1824" y="300.5082" width="8.8949" height="6.7041" fill="#69d2df" stroke="#0d1b25" stroke-width="1.207"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85abf4226f6362ef3ca" data-status="exact" data-value="0">
+<title>lens_core · &lt;metrics::catalog::Source as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-core/src/metrics/catalog.rs:16 · 3 expressions</title>
+<rect x="498.1824" y="307.2122" width="8.8949" height="6.7041" fill="#69d2df" stroke="#0d1b25" stroke-width="1.207"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a7aa22ef777f9c99d" data-status="exact" data-value="0">
+<title>lens_core · &lt;metrics::catalog::Reduction as std::cmp::Eq&gt;::assert_receiver_is_total_eq
+0 sites · exact
+crates/lens-core/src/metrics/catalog.rs:8 · 1 expressions</title>
+<rect x="498.1824" y="313.9163" width="8.8949" height="2.2347" fill="#69d2df" stroke="#0d1b25" stroke-width="0.402"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a72bab252ec69a010" data-status="exact" data-value="20">
+<title>lens_core · query::selection::Selection::&lt;&apos;_&gt;::matches_module
+20 sites · exact
+crates/lens-core/src/query/selection.rs:17 · 87 expressions</title>
+<rect x="507.0773" y="157.6188" width="31.8861" height="54.2347" fill="#d2e8bb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a31dfb8c393f89238" data-status="exact" data-value="21">
+<title>lens_core · query::selection::Selection::&lt;&apos;_&gt;::matcher
+21 sites · exact
+crates/lens-core/src/query/selection.rs:44 · 85 expressions</title>
+<rect x="538.9634" y="157.6188" width="31.1531" height="54.2347" fill="#d5e8ba" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a512ccd044f47afd3" data-status="exact" data-value="17">
+<title>lens_core · query::selection::&lt;impl query::QueryEngine&lt;&apos;a&gt;&gt;::scopes
+17 sites · exact
+crates/lens-core/src/query/selection.rs:79 · 62 expressions</title>
+<rect x="570.1165" y="157.6188" width="37.0172" height="33.2926" fill="#cae6bd" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aeea9ee4a1dde7bee" data-status="exact" data-value="7">
+<title>lens_core · &lt;query::selection::Selection&lt;&apos;a&gt; as std::default::Default&gt;::default
+7 sites · exact
+crates/lens-core/src/query/selection.rs:5 · 16 expressions</title>
+<rect x="570.1165" y="190.9114" width="15.1865" height="20.9421" fill="#a7dfc9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a7e84600e5e569708" data-status="exact" data-value="6">
+<title>lens_core · query::selection::&lt;impl query::QueryEngine&lt;&apos;a&gt;&gt;::select
+6 sites · exact
+crates/lens-core/src/query/selection.rs:64 · 15 expressions</title>
+<rect x="585.3030" y="190.9114" width="14.2374" height="20.9421" fill="#a3decb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aaf18d4fcec8d6758" data-status="exact" data-value="2">
+<title>lens_core · query::selection::&lt;impl query::QueryEngine&lt;&apos;a&gt;&gt;::resolve
+2 sites · exact
+crates/lens-core/src/query/selection.rs:70 · 8 expressions</title>
+<rect x="599.5404" y="190.9114" width="7.5933" height="20.9421" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85af167c6c873d75ba9" data-status="exact" data-value="20">
+<title>lens_core · metrics::structure::StructuralMetric::collect
+20 sites · exact
+crates/lens-core/src/metrics/structure.rs:18 · 86 expressions</title>
+<rect x="507.0773" y="211.8535" width="57.6680" height="29.6431" fill="#d2e8bb" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="535.911" y="230.415" font-weight="bold" font-size="11">coll…</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85ac0fc2e57f0b0b404" data-status="exact" data-value="8">
+<title>lens_core · metrics::structure::StructuralMetric::clones
+8 sites · exact
+crates/lens-core/src/metrics/structure.rs:46 · 46 expressions</title>
+<rect x="507.0773" y="241.4966" width="35.0684" height="26.0737" fill="#abe0c8" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a28f326f49d8d4e4c" data-status="exact" data-value="8">
+<title>lens_core · metrics::structure::InstanceMetric::collect
+8 sites · exact
+crates/lens-core/src/metrics/structure.rs:63 · 44 expressions</title>
+<rect x="507.0773" y="267.5702" width="35.0684" height="24.9400" fill="#abe0c8" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a62768d9e538114e1" data-status="exact" data-value="8">
+<title>lens_core · metrics::structure::StructuralMetric::branch_sites
+8 sites · exact
+crates/lens-core/src/metrics/structure.rs:37 · 32 expressions</title>
+<rect x="542.1457" y="241.4966" width="22.5996" height="28.1455" fill="#abe0c8" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a918f8baeba1f9ace" data-status="exact" data-value="1">
+<title>lens_core · &lt;metrics::structure::StructuralMetric as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/metrics/structure.rs:7 · 12 expressions</title>
+<rect x="542.1457" y="269.6421" width="13.5598" height="17.5909" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a2751ff028e749815" data-status="exact" data-value="1">
+<title>lens_core · &lt;metrics::structure::InstanceMetric as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/metrics/structure.rs:56 · 8 expressions</title>
+<rect x="555.7054" y="269.6421" width="9.0398" height="17.5909" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a1f9f96a3af57b82f" data-status="exact" data-value="0">
+<title>lens_core · &lt;metrics::structure::InstanceMetric as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-core/src/metrics/structure.rs:56 · 3 expressions</title>
+<rect x="542.1457" y="287.2330" width="11.2998" height="5.2773" fill="#69d2df" stroke="#0d1b25" stroke-width="0.950"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ac9c5a313973e6ab" data-status="exact" data-value="0">
+<title>lens_core · &lt;metrics::structure::StructuralMetric as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-core/src/metrics/structure.rs:7 · 3 expressions</title>
+<rect x="553.4455" y="287.2330" width="11.2998" height="5.2773" fill="#69d2df" stroke="#0d1b25" stroke-width="0.950"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a23c2c7835dfec230" data-status="exact" data-value="12">
+<title>lens_core · metrics::calls::CallMetric::collect
+12 sites · exact
+crates/lens-core/src/metrics/calls.rs:46 · 67 expressions</title>
+<rect x="564.7453" y="211.8535" width="42.3884" height="31.4186" fill="#bae3c3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a6a5efcc8deca56b2" data-status="exact" data-value="7">
+<title>lens_core · metrics::calls::CallMetric::contribution
+7 sites · exact
+crates/lens-core/src/metrics/calls.rs:68 · 49 expressions</title>
+<rect x="564.7453" y="243.2721" width="42.3884" height="22.9778" fill="#a7dfc9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ab883061cf28ba11e" data-status="exact" data-value="4">
+<title>lens_core · &lt;metrics::calls::Locality as std::str::FromStr&gt;::from_str
+4 sites · exact
+crates/lens-core/src/metrics/calls.rs:19 · 14 expressions</title>
+<rect x="564.7453" y="266.2499" width="18.1665" height="15.3185" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a370e0751fe8d2e34" data-status="exact" data-value="1">
+<title>lens_core · &lt;metrics::calls::CallMetric as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/metrics/calls.rs:37 · 10 expressions</title>
+<rect x="564.7453" y="281.5685" width="18.1665" height="10.9418" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ac6456165b65b9a7c" data-status="exact" data-value="2">
+<title>lens_core · &lt;metrics::calls::Locality as std::cmp::PartialEq&gt;::eq
+2 sites · exact
+crates/lens-core/src/metrics/calls.rs:9 · 10 expressions</title>
+<rect x="582.9117" y="266.2499" width="13.4566" height="14.7714" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85aa3d83dbc8fff41de" data-status="exact" data-value="1">
+<title>lens_core · &lt;metrics::calls::Locality as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/metrics/calls.rs:9 · 8 expressions</title>
+<rect x="596.3684" y="266.2499" width="10.7653" height="14.7714" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a6920cb47763e7075" data-status="exact" data-value="0">
+<title>lens_core · metrics::calls::Locality::label
+0 sites · exact
+crates/lens-core/src/metrics/calls.rs:29 · 5 expressions</title>
+<rect x="582.9117" y="281.0214" width="8.6507" height="11.4889" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a6d8facec1a2cd9e4" data-status="exact" data-value="0">
+<title>lens_core · &lt;metrics::calls::Locality as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-core/src/metrics/calls.rs:9 · 3 expressions</title>
+<rect x="591.5624" y="281.0214" width="10.3808" height="5.7444" fill="#69d2df" stroke="#0d1b25" stroke-width="1.034"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ac73a3c4cd0744365" data-status="exact" data-value="0">
+<title>lens_core · &lt;metrics::calls::CallMetric as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-core/src/metrics/calls.rs:37 · 3 expressions</title>
+<rect x="591.5624" y="286.7658" width="10.3808" height="5.7444" fill="#69d2df" stroke="#0d1b25" stroke-width="1.034"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a29e3556184c1d99f" data-status="exact" data-value="0">
+<title>lens_core · &lt;metrics::calls::Locality as std::default::Default&gt;::default
+0 sites · exact
+crates/lens-core/src/metrics/calls.rs:9 · 2 expressions</title>
+<rect x="601.9433" y="281.0214" width="5.1904" height="7.6593" fill="#69d2df" stroke="#0d1b25" stroke-width="0.934"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85adfa62a35fb36976a" data-status="exact" data-value="0">
+<title>lens_core · &lt;metrics::calls::Locality as std::cmp::Eq&gt;::assert_receiver_is_total_eq
+0 sites · exact
+crates/lens-core/src/metrics/calls.rs:9 · 1 expressions</title>
+<rect x="601.9433" y="288.6806" width="5.1904" height="3.8296" fill="#69d2df" stroke="#0d1b25" stroke-width="0.689"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85af6c00c288583134e" data-status="exact" data-value="10">
+<title>lens_core · metrics::events::EventMetric::collect
+10 sites · exact
+crates/lens-core/src/metrics/events.rs:13 · 59 expressions</title>
+<rect x="507.0773" y="292.5103" width="49.6078" height="23.6408" fill="#b3e1c5" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="531.881" y="308.071" font-weight="bold" font-size="11">col…</text></g>
+</g>
+<g class="tile" data-id="86b24ae820bba85ab63b66e7216fb81b" data-status="exact" data-value="1">
+<title>lens_core · &lt;metrics::events::EventMetric as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/metrics/events.rs:4 · 10 expressions</title>
+<rect x="556.6851" y="292.5103" width="10.9305" height="18.1852" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ac510fb92c21232cb" data-status="exact" data-value="0">
+<title>lens_core · &lt;metrics::events::EventMetric as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-core/src/metrics/events.rs:4 · 3 expressions</title>
+<rect x="556.6851" y="310.6955" width="10.9305" height="5.4556" fill="#69d2df" stroke="#0d1b25" stroke-width="0.982"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85afd5b95a443a5e9a7" data-status="exact" data-value="1">
+<title>lens_core · &lt;Error as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-core/src/lib.rs:13 · 18 expressions</title>
+<rect x="567.6156" y="292.5103" width="15.1346" height="23.6408" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ae53229d5f1289b23" data-status="exact" data-value="2">
+<title>lens_core · Error::new
+2 sites · exact
+crates/lens-core/src/lib.rs:21 · 7 expressions</title>
+<rect x="582.7502" y="292.5103" width="10.9305" height="12.7296" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85acb2c3bcfc03777e2" data-status="exact" data-value="1">
+<title>lens_core · &lt;Error as std::fmt::Display&gt;::fmt
+1 sites · exact
+crates/lens-core/src/lib.rs:36 · 6 expressions</title>
+<rect x="582.7502" y="305.2399" width="10.9305" height="10.9111" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85ae1d0d9590ceac218" data-status="exact" data-value="2">
+<title>lens_core · &lt;Error as std::convert::From&lt;std::io::Error&gt;&gt;::from
+2 sites · exact
+crates/lens-core/src/lib.rs:42 · 6 expressions</title>
+<rect x="593.6807" y="292.5103" width="13.4530" height="8.8653" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85a639e47e13a62f969" data-status="exact" data-value="1">
+<title>lens_core · Error::report
+1 sites · exact
+crates/lens-core/src/lib.rs:28 · 5 expressions</title>
+<rect x="593.6807" y="301.3756" width="13.4530" height="7.3877" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="86b24ae820bba85adbb07fc1ee3def62" data-status="exact" data-value="1">
+<title>lens_core · Error::request
+1 sites · exact
+crates/lens-core/src/lib.rs:31 · 5 expressions</title>
+<rect x="593.6807" y="308.7633" width="13.4530" height="7.3877" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a7185c9a9076dcd9c33" data-status="exact" data-value="106">
+<title>lens · args::Arguments::parse
+106 sites · exact
+crates/lens-cli/src/args.rs:243 · 433 expressions</title>
+<rect x="623.1337" y="34.0000" width="71.4061" height="142.9050" fill="#ffaf6d" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="658.837" y="101.492" font-weight="bold" font-size="11">parse</text><text x="658.837" y="116.452" font-size="10">106</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71578e0c7d085cfba4" data-status="exact" data-value="42">
+<title>lens · args::Arguments::help
+42 sites · exact
+crates/lens-cli/src/args.rs:177 · 219 expressions</title>
+<rect x="694.5398" y="34.0000" width="60.0273" height="85.9785" fill="#ffefa9" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="724.554" y="73.029" font-weight="bold" font-size="11">help</text><text x="724.554" y="87.989" font-size="10">42</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71bcb0ddafa363597d" data-status="exact" data-value="17">
+<title>lens · args::Arguments::options_for
+17 sites · exact
+crates/lens-cli/src/args.rs:107 · 145 expressions</title>
+<rect x="694.5398" y="119.9785" width="60.0273" height="56.9264" fill="#cae6bd" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="724.554" y="144.482" font-weight="bold" font-size="11">opti…</text><text x="724.554" y="159.442" font-size="10">17</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71c6ce2c5e890d3f04" data-status="exact" data-value="44">
+<title>lens · args::parse_blend
+44 sites · exact
+crates/lens-cli/src/args.rs:430 · 143 expressions</title>
+<rect x="754.5672" y="34.0000" width="48.5265" height="69.4468" fill="#ffeda7" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="778.830" y="64.763" font-weight="bold" font-size="11">par…</text><text x="778.830" y="79.723" font-size="10">44</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a7196ddbf58216fad50" data-status="exact" data-value="34">
+<title>lens · args::Arguments::query
+34 sites · exact
+crates/lens-cli/src/args.rs:405 · 134 expressions</title>
+<rect x="803.0937" y="34.0000" width="45.4724" height="69.4468" fill="#f2eeb0" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71cdffbcc594943f62" data-status="exact" data-value="18">
+<title>lens · args::Arguments::filter_label
+18 sites · exact
+crates/lens-cli/src/args.rs:392 · 74 expressions</title>
+<rect x="754.5672" y="103.4468" width="40.7435" height="42.8024" fill="#cde7bc" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a716c6f9eda3083e936" data-status="exact" data-value="14">
+<title>lens · args::Arguments::check_saved_input
+14 sites · exact
+crates/lens-cli/src/args.rs:347 · 53 expressions</title>
+<rect x="754.5672" y="146.2492" width="40.7435" height="30.6558" fill="#c1e4c1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71f9c27dd7e06db49a" data-status="exact" data-value="14">
+<title>lens · args::Arguments::selection
+14 sites · exact
+crates/lens-cli/src/args.rs:376 · 49 expressions</title>
+<rect x="795.3107" y="103.4468" width="31.4399" height="36.7291" fill="#c1e4c1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a7148c2f500c132d9c6" data-status="exact" data-value="8">
+<title>lens · args::Arguments::depth
+8 sites · exact
+crates/lens-cli/src/args.rs:367 · 34 expressions</title>
+<rect x="826.7506" y="103.4468" width="21.8154" height="36.7291" fill="#abe0c8" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71bf0b2e1f90cbb8b5" data-status="exact" data-value="10">
+<title>lens · args::Arguments::number
+10 sites · exact
+crates/lens-cli/src/args.rs:361 · 33 expressions</title>
+<rect x="795.3107" y="140.1759" width="21.1738" height="36.7291" fill="#b3e1c5" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a7177445e32d73ce6de" data-status="exact" data-value="7">
+<title>lens · args::Arguments::required
+7 sites · exact
+crates/lens-cli/src/args.rs:340 · 26 expressions</title>
+<rect x="816.4845" y="140.1759" width="32.0815" height="19.0991" fill="#a7dfc9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71f2548649ad9ef534" data-status="exact" data-value="4">
+<title>lens · args::Arguments::values
+4 sites · exact
+crates/lens-cli/src/args.rs:333 · 9 expressions</title>
+<rect x="816.4845" y="159.2750" width="12.0306" height="17.6300" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a713e813631a835ee88" data-status="exact" data-value="2">
+<title>lens · args::Arguments::get
+2 sites · exact
+crates/lens-cli/src/args.rs:330 · 5 expressions</title>
+<rect x="828.5151" y="159.2750" width="13.3673" height="8.8150" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a714e58e62249f25365" data-status="exact" data-value="1">
+<title>lens · args::Arguments::has
+1 sites · exact
+crates/lens-cli/src/args.rs:344 · 5 expressions</title>
+<rect x="828.5151" y="168.0900" width="13.3673" height="8.8150" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a716289ce72bc7c19b7" data-status="exact" data-value="0">
+<title>lens · args::filters_population
+0 sites · exact
+crates/lens-cli/src/args.rs:99 · 5 expressions</title>
+<rect x="841.8824" y="159.2750" width="6.6837" height="17.6300" fill="#69d2df" stroke="#0d1b25" stroke-width="1.203"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a714815e8574eb89740" data-status="exact" data-value="117">
+<title>lens · svg::export
+117 sites · exact
+crates/lens-cli/src/svg/mod.rs:78 · 415 expressions</title>
+<rect x="623.1337" y="176.9050" width="70.2361" height="139.2461" fill="#ffa765" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="658.252" y="242.568" font-weight="bold" font-size="11">export</text><text x="658.252" y="257.528" font-size="10">117</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71ae2a79f88cf70f98" data-status="exact" data-value="75">
+<title>lens · svg::display
+75 sites · exact
+crates/lens-cli/src/svg/mod.rs:130 · 346 expressions</title>
+<rect x="693.3697" y="176.9050" width="100.8691" height="80.8375" fill="#ffcb87" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="743.804" y="212.644" font-weight="bold" font-size="13">display</text><text x="743.804" y="230.324" font-size="12">75</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71f3620a7f2b2cf6c7" data-status="exact" data-value="61">
+<title>lens · svg::Batch::plan
+61 sites · exact
+crates/lens-cli/src/svg/mod.rs:198 · 250 expressions</title>
+<rect x="693.3697" y="257.7424" width="100.8691" height="58.4086" fill="#ffd994" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="743.804" y="282.267" font-weight="bold" font-size="13">plan</text><text x="743.804" y="299.947" font-size="12">61</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71391118964bad6b74" data-status="exact" data-value="43">
+<title>lens · svg::Input::open
+43 sites · exact
+crates/lens-cli/src/svg/mod.rs:30 · 159 expressions</title>
+<rect x="794.2389" y="176.9050" width="54.3272" height="68.9724" fill="#ffeea8" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="821.402" y="207.431" font-weight="bold" font-size="11">open</text><text x="821.402" y="222.391" font-size="10">43</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a717c7ccc6f46fe106e" data-status="exact" data-value="10">
+<title>lens · svg::Batch::publish
+10 sites · exact
+crates/lens-cli/src/svg/mod.rs:256 · 56 expressions</title>
+<rect x="794.2389" y="245.8773" width="33.4321" height="39.4747" fill="#b3e1c5" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71326050a13ffc731b" data-status="exact" data-value="13">
+<title>lens · svg::Input::default_directory
+13 sites · exact
+crates/lens-cli/src/svg/mod.rs:63 · 35 expressions</title>
+<rect x="827.6710" y="245.8773" width="20.8951" height="39.4747" fill="#bee4c2" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71def0c845d6dbdf53" data-status="exact" data-value="6">
+<title>lens · svg::Batch::stage
+6 sites · exact
+crates/lens-cli/src/svg/mod.rs:251 · 27 expressions</title>
+<rect x="794.2389" y="285.3521" width="20.6596" height="30.7990" fill="#a3decb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71ee47b18749e7aabe" data-status="exact" data-value="7">
+<title>lens · svg::io_error
+7 sites · exact
+crates/lens-cli/src/svg/mod.rs:177 · 27 expressions</title>
+<rect x="814.8985" y="285.3521" width="20.6596" height="30.7990" fill="#a7dfc9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71e524851f80211101" data-status="exact" data-value="3">
+<title>lens · svg::Input::path
+3 sites · exact
+crates/lens-cli/src/svg/mod.rs:56 · 9 expressions</title>
+<rect x="835.5581" y="285.3521" width="13.0079" height="16.3053" fill="#92dad1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71135d34fb77d7b60d" data-status="exact" data-value="3">
+<title>lens · svg::Target::staged
+3 sites · exact
+crates/lens-cli/src/svg/mod.rs:187 · 8 expressions</title>
+<rect x="835.5581" y="301.6574" width="13.0079" height="14.4936" fill="#92dad1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a713cddd065049eea70" data-status="exact" data-value="101">
+<title>lens · scan::ScanPlan::execute
+101 sites · exact
+crates/lens-cli/src/scan.rs:214 · 354 expressions</title>
+<rect x="848.5660" y="34.0000" width="99.7257" height="83.6548" fill="#ffb471" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="898.429" y="71.147" font-weight="bold" font-size="13">execute</text><text x="898.429" y="88.827" font-size="12">101</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71f3f8ccba665b8544" data-status="exact" data-value="66">
+<title>lens · scan::ScanPlan::new
+66 sites · exact
+crates/lens-cli/src/scan.rs:137 · 281 expressions</title>
+<rect x="848.5660" y="117.6548" width="99.7257" height="66.4040" fill="#ffd48f" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="898.429" y="146.177" font-weight="bold" font-size="13">new</text><text x="898.429" y="163.857" font-size="12">66</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71eee085dd397d2e43" data-status="exact" data-value="42">
+<title>lens · scan::Toolchain::wrapper
+42 sites · exact
+crates/lens-cli/src/scan.rs:69 · 134 expressions</title>
+<rect x="948.2918" y="34.0000" width="46.5683" height="67.8124" fill="#ffefa9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71854e6883de7c41da" data-status="exact" data-value="31">
+<title>lens · scan::run
+31 sites · exact
+crates/lens-cli/src/scan.rs:303 · 115 expressions</title>
+<rect x="994.8601" y="34.0000" width="39.9653" height="67.8124" fill="#ecedb2" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71b10b1273641132c4" data-status="exact" data-value="28">
+<title>lens · scan::Toolchain::find
+28 sites · exact
+crates/lens-cli/src/scan.rs:37 · 95 expressions</title>
+<rect x="948.2918" y="101.8124" width="46.7053" height="47.9350" fill="#e5ecb4" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a711489f1069b897825" data-status="exact" data-value="19">
+<title>lens · scan::ReportOutput::new
+19 sites · exact
+crates/lens-cli/src/scan.rs:278 · 68 expressions</title>
+<rect x="948.2918" y="149.7474" width="46.7053" height="34.3114" fill="#cfe7bb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a7125025416bf94dc80" data-status="exact" data-value="18">
+<title>lens · scan::output
+18 sites · exact
+crates/lens-cli/src/scan.rs:18 · 60 expressions</title>
+<rect x="994.9970" y="101.8124" width="39.8284" height="35.5020" fill="#cde7bc" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71aeff834973689fd6" data-status="exact" data-value="16">
+<title>lens · scan::Toolchain::library_path
+16 sites · exact
+crates/lens-cli/src/scan.rs:107 · 42 expressions</title>
+<rect x="994.9970" y="137.3145" width="39.8284" height="24.8514" fill="#c7e5be" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a719320471d2a137e30" data-status="exact" data-value="4">
+<title>lens · scan::Toolchain::cargo
+4 sites · exact
+crates/lens-cli/src/scan.rs:61 · 19 expressions</title>
+<rect x="994.9970" y="162.1659" width="20.4524" height="21.8929" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a7135bda4383673d438" data-status="exact" data-value="3">
+<title>lens · scan::ReportOutput::save
+3 sites · exact
+crates/lens-cli/src/scan.rs:298 · 9 expressions</title>
+<rect x="1015.4494" y="162.1659" width="19.3760" height="10.9465" fill="#92dad1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a712d17fb91764eb2e1" data-status="exact" data-value="1">
+<title>lens · scan::ScanPlan::output_dir
+1 sites · exact
+crates/lens-cli/src/scan.rs:210 · 5 expressions</title>
+<rect x="1015.4494" y="173.1123" width="10.7644" height="10.9465" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a717b9e48070584c837" data-status="exact" data-value="0">
+<title>lens · scan::ReportOutput::path
+0 sites · exact
+crates/lens-cli/src/scan.rs:294 · 4 expressions</title>
+<rect x="1026.2139" y="173.1123" width="8.6115" height="10.9465" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a712824739bbb08c400" data-status="exact" data-value="163">
+<title>lens · output::display
+163 sites · exact
+crates/lens-cli/src/output.rs:94 · 736 expressions</title>
+<rect x="848.5660" y="184.0588" width="131.3093" height="132.0922" fill="#ff8646" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="914.221" y="245.425" font-weight="bold" font-size="13">display</text><text x="914.221" y="263.105" font-size="12">163</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a7126733e9c5139f6c9" data-status="exact" data-value="29">
+<title>lens · output::Projection::&lt;&apos;a&gt;::project
+29 sites · exact
+crates/lens-cli/src/output.rs:19 · 100 expressions</title>
+<rect x="979.8753" y="184.0588" width="54.9501" height="42.8871" fill="#e8ecb3" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="1007.350" y="201.542" font-weight="bold" font-size="11">proj…</text><text x="1007.350" y="216.502" font-size="10">29</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71ffde8498e97e46fb" data-status="exact" data-value="23">
+<title>lens · output::Projection::&lt;&apos;a&gt;::page
+23 sites · exact
+crates/lens-cli/src/output.rs:53 · 99 expressions</title>
+<rect x="979.8753" y="226.9459" width="54.9501" height="42.4582" fill="#dae9b8" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="1007.350" y="244.215" font-weight="bold" font-size="11">page</text><text x="1007.350" y="259.175" font-size="10">23</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a7123c1dec430e2fcf0" data-status="exact" data-value="10">
+<title>lens · output::locality_counts
+10 sites · exact
+crates/lens-cli/src/output.rs:81 · 60 expressions</title>
+<rect x="979.8753" y="269.4041" width="30.2478" height="46.7469" fill="#b3e1c5" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71e1303a7b1c365e4d" data-status="exact" data-value="7">
+<title>lens · output::Projection::&lt;&apos;a&gt;::single
+7 sites · exact
+crates/lens-cli/src/output.rs:49 · 21 expressions</title>
+<rect x="1010.1231" y="269.4041" width="24.7023" height="20.0344" fill="#a7dfc9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71dd8384eaf636046d" data-status="exact" data-value="6">
+<title>lens · output::Projection::&lt;&apos;a&gt;::new
+6 sites · exact
+crates/lens-cli/src/output.rs:11 · 16 expressions</title>
+<rect x="1010.1231" y="289.4385" width="24.7023" height="15.2643" fill="#a3decb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a719993a7e2fd8cf29e" data-status="exact" data-value="2">
+<title>lens · output::cell
+2 sites · exact
+crates/lens-cli/src/output.rs:197 · 12 expressions</title>
+<rect x="1010.1231" y="304.7028" width="24.7023" height="11.4482" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a716c9524ca9f65d02a" data-status="exact" data-value="111">
+<title>lens · execute
+111 sites · exact
+crates/lens-cli/src/main.rs:25 · 420 expressions</title>
+<rect x="1034.8254" y="34.0000" width="85.0113" height="116.4307" fill="#ffab69" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="1077.331" y="88.255" font-weight="bold" font-size="11">execute</text><text x="1077.331" y="103.215" font-size="10">111</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a715d4a62857b6423a2" data-status="exact" data-value="52">
+<title>lens · run
+52 sites · exact
+crates/lens-cli/src/main.rs:88 · 225 expressions</title>
+<rect x="1119.8367" y="34.0000" width="64.1633" height="82.6401" fill="#ffe39e" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="1151.918" y="71.360" font-weight="bold" font-size="11">run</text><text x="1151.918" y="86.320" font-size="10">52</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71e08310e766215d69" data-status="exact" data-value="20">
+<title>lens · main
+20 sites · exact
+crates/lens-cli/src/main.rs:116 · 92 expressions</title>
+<rect x="1119.8367" y="116.6401" width="64.1633" height="33.7906" fill="#d2e8bb" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="1151.918" y="137.275" font-weight="bold" font-size="11">main</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a7120bd92613ad4a136" data-status="exact" data-value="76">
+<title>lens · svg::options::Options::parse
+76 sites · exact
+crates/lens-cli/src/svg/options.rs:145 · 318 expressions</title>
+<rect x="1034.8254" y="150.4307" width="84.2585" height="88.9423" fill="#ffca86" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="1076.955" y="190.942" font-weight="bold" font-size="11">parse</text><text x="1076.955" y="205.902" font-size="10">76</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a7174f3bf81d29b4a0f" data-status="exact" data-value="39">
+<title>lens · svg::options::Destination::parse
+39 sites · exact
+crates/lens-cli/src/svg/options.rs:98 · 153 expressions</title>
+<rect x="1119.0839" y="150.4307" width="64.9161" height="55.5436" fill="#fcf0ac" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="1151.542" y="174.243" font-weight="bold" font-size="11">parse</text><text x="1151.542" y="189.203" font-size="10">39</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a7160ea4da368b1c367" data-status="exact" data-value="24">
+<title>lens · svg::options::Options::metrics
+24 sites · exact
+crates/lens-cli/src/svg/options.rs:230 · 85 expressions</title>
+<rect x="1119.0839" y="205.9743" width="59.9768" height="33.3988" fill="#dceab7" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="1149.072" y="226.414" font-weight="bold" font-size="11">metr…</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71cc656cc666e0efae" data-status="exact" data-value="1">
+<title>lens · svg::options::Destination::path
+1 sites · exact
+crates/lens-cli/src/svg/options.rs:91 · 7 expressions</title>
+<rect x="1179.0607" y="205.9743" width="4.9393" height="33.3988" fill="#80d7d7" stroke="#0d1b25" stroke-width="0.889"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a7193b0e86513441219" data-status="exact" data-value="61">
+<title>lens · render::render
+61 sites · exact
+crates/lens-cli/src/render.rs:37 · 203 expressions</title>
+<rect x="1034.8254" y="239.3731" width="62.3095" height="76.7779" fill="#ffd994" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="1065.980" y="273.802" font-weight="bold" font-size="11">render</text><text x="1065.980" y="288.762" font-size="10">61</text></g>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a711935426d5e92101f" data-status="exact" data-value="37">
+<title>lens · render::sources
+37 sites · exact
+crates/lens-cli/src/render.rs:10 · 146 expressions</title>
+<rect x="1097.1350" y="239.3731" width="44.8138" height="76.7779" fill="#f8f0ad" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71b5fcda8416d96d01" data-status="exact" data-value="19">
+<title>lens · files::publish
+19 sites · exact
+crates/lens-cli/src/files.rs:37 · 70 expressions</title>
+<rect x="1141.9487" y="239.3731" width="42.0513" height="39.2296" fill="#cfe7bb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71fe5eb9509e2ec0c8" data-status="exact" data-value="18">
+<title>lens · files::Scratch::in_dir
+18 sites · exact
+crates/lens-cli/src/files.rs:14 · 55 expressions</title>
+<rect x="1141.9487" y="278.6027" width="34.5197" height="37.5483" fill="#cde7bc" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71654bb2c923d0385c" data-status="exact" data-value="2">
+<title>lens · files::Scratch::new
+2 sites · exact
+crates/lens-cli/src/files.rs:10 · 6 expressions</title>
+<rect x="1176.4684" y="278.6027" width="7.5316" height="18.7742" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="9dbda6409b0e5a71bde01b54ba031" data-status="exact" data-value="1">
+<title>lens · &lt;files::Scratch as std::ops::Drop&gt;::drop
+1 sites · exact
+crates/lens-cli/src/files.rs:32 · 6 expressions</title>
+<rect x="1176.4684" y="297.3769" width="7.5316" height="18.7742" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c937125baf0e0211c5a" data-status="exact" data-value="127">
+<title>lens_svg · document::Canvas::&lt;&apos;a&gt;::tile
+127 sites · exact
+crates/lens-svg/src/document.rs:362 · 862 expressions</title>
+<rect x="0.0000" y="366.1510" width="129.9397" height="225.7964" fill="#ff9f5e" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="64.970" y="474.369" font-weight="bold" font-size="13">tile</text><text x="64.970" y="492.049" font-size="12">127</text></g>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93636b5284a85d385" data-status="exact" data-value="134">
+<title>lens_svg · document::Canvas::&lt;&apos;a&gt;::render
+134 sites · exact
+crates/lens-svg/src/document.rs:144 · 765 expressions</title>
+<rect x="129.9397" y="366.1510" width="115.3177" height="225.7964" fill="#ff9a59" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="187.599" y="474.369" font-weight="bold" font-size="13">render</text><text x="187.599" y="492.049" font-size="12">134</text></g>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c938c2622efa3a03e36" data-status="exact" data-value="63">
+<title>lens_svg · document::Canvas::&lt;&apos;a&gt;::crate_headings
+63 sites · exact
+crates/lens-svg/src/document.rs:301 · 386 expressions</title>
+<rect x="245.2575" y="366.1510" width="107.3284" height="122.4121" fill="#ffd792" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="298.922" y="422.677" font-weight="bold" font-size="13">crate_hea…</text><text x="298.922" y="440.357" font-size="12">63</text></g>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93e3fe655fdbea6b96" data-status="exact" data-value="48">
+<title>lens_svg · document::Canvas::&lt;&apos;a&gt;::header
+48 sites · exact
+crates/lens-svg/src/document.rs:219 · 326 expressions</title>
+<rect x="245.2575" y="488.5631" width="107.3284" height="103.3843" fill="#ffe8a2" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="298.922" y="535.575" font-weight="bold" font-size="13">header</text><text x="298.922" y="553.255" font-size="12">48</text></g>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93c633bd4ab85b34aa" data-status="exact" data-value="57">
+<title>lens_svg · document::Canvas::&lt;&apos;a&gt;::footer
+57 sites · exact
+crates/lens-svg/src/document.rs:269 · 307 expressions</title>
+<rect x="352.5859" y="366.1510" width="115.5880" height="90.4019" fill="#ffdd99" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="410.380" y="406.672" font-weight="bold" font-size="13">footer</text><text x="410.380" y="424.352" font-size="12">57</text></g>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c936c55c4cd22296318" data-status="exact" data-value="26">
+<title>lens_svg · document::source_link
+26 sites · exact
+crates/lens-svg/src/document.rs:527 · 127 expressions</title>
+<rect x="468.1738" y="366.1510" width="47.8165" height="90.4019" fill="#e1ebb5" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93688234395ec652d3" data-status="exact" data-value="23">
+<title>lens_svg · document::number
+23 sites · exact
+crates/lens-svg/src/document.rs:471 · 122 expressions</title>
+<rect x="352.5859" y="456.5529" width="60.3340" height="68.8255" fill="#dae9b8" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="382.753" y="487.006" font-weight="bold" font-size="11">number</text><text x="382.753" y="501.966" font-size="10">23</text></g>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c936c772153a15b7417" data-status="exact" data-value="19">
+<title>lens_svg · document::Palette::color
+19 sites · exact
+crates/lens-svg/src/document.rs:60 · 118 expressions</title>
+<rect x="352.5859" y="525.3785" width="60.3340" height="66.5690" fill="#cfe7bb" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="382.753" y="554.703" font-weight="bold" font-size="11">color</text><text x="382.753" y="569.663" font-size="10">19</text></g>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c9322020e3ba510a1f7" data-status="exact" data-value="17">
+<title>lens_svg · document::Canvas::&lt;&apos;a&gt;::arrange
+17 sites · exact
+crates/lens-svg/src/document.rs:112 · 112 expressions</title>
+<rect x="412.9198" y="456.5529" width="65.5903" height="58.1206" fill="#cae6bd" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="445.715" y="481.653" font-weight="bold" font-size="11">arrange</text><text x="445.715" y="496.613" font-size="10">17</text></g>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93fc26212d697429e0" data-status="exact" data-value="10">
+<title>lens_svg · document::Canvas::&lt;&apos;a&gt;::badges
+10 sites · exact
+crates/lens-svg/src/document.rs:343 · 64 expressions</title>
+<rect x="478.5102" y="456.5529" width="37.4802" height="58.1206" fill="#b3e1c5" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c9311470eb40f997545" data-status="exact" data-value="14">
+<title>lens_svg · document::escape
+14 sites · exact
+crates/lens-svg/src/document.rs:510 · 48 expressions</title>
+<rect x="412.9198" y="514.6735" width="40.5235" height="40.3168" fill="#c1e4c1" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c933bf93da8a4d616f6" data-status="exact" data-value="6">
+<title>lens_svg · document::count
+6 sites · exact
+crates/lens-svg/src/document.rs:467 · 44 expressions</title>
+<rect x="412.9198" y="554.9903" width="40.5235" height="36.9571" fill="#a3decb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c936542c331a8d34003" data-status="exact" data-value="7">
+<title>lens_svg · document::fit
+7 sites · exact
+crates/lens-svg/src/document.rs:493 · 42 expressions</title>
+<rect x="453.4433" y="514.6735" width="35.0264" height="40.8137" fill="#a7dfc9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93efe95fe887825d41" data-status="exact" data-value="5">
+<title>lens_svg · document::Canvas::&lt;&apos;a&gt;::new
+5 sites · exact
+crates/lens-svg/src/document.rs:84 · 33 expressions</title>
+<rect x="488.4696" y="514.6735" width="27.5207" height="40.8137" fill="#9eddcd" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93f29f1def676c4167" data-status="exact" data-value="0">
+<title>lens_svg · document::Palette::new
+0 sites · exact
+crates/lens-svg/src/document.rs:37 · 19 expressions</title>
+<rect x="453.4433" y="555.4872" width="30.8068" height="20.9923" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c935ec97443e9f6178f" data-status="exact" data-value="4">
+<title>lens_svg · document::columns
+4 sites · exact
+crates/lens-svg/src/document.rs:490 · 14 expressions</title>
+<rect x="453.4433" y="576.4795" width="30.8068" height="15.4680" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c9347cdc0b1c14ee596" data-status="exact" data-value="1">
+<title>lens_svg · document::Canvas::&lt;&apos;a&gt;::layout
+1 sites · exact
+crates/lens-svg/src/document.rs:104 · 10 expressions</title>
+<rect x="484.2500" y="555.4872" width="15.8702" height="21.4472" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93e4fa01bf6a00c3d6" data-status="exact" data-value="0">
+<title>lens_svg · document::fits_badge
+0 sites · exact
+crates/lens-svg/src/document.rs:22 · 10 expressions</title>
+<rect x="500.1202" y="555.4872" width="15.8702" height="21.4472" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c931a1dffcb08443018" data-status="exact" data-value="0">
+<title>lens_svg · document::Canvas::&lt;&apos;a&gt;::map_width
+0 sites · exact
+crates/lens-svg/src/document.rs:97 · 7 expressions</title>
+<rect x="484.2500" y="576.9344" width="15.8702" height="15.0130" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c936e7e8748d778604c" data-status="exact" data-value="0">
+<title>lens_svg · document::Canvas::&lt;&apos;a&gt;::map_height
+0 sites · exact
+crates/lens-svg/src/document.rs:100 · 7 expressions</title>
+<rect x="500.1202" y="576.9344" width="15.8702" height="15.0130" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93b9d3fcbcd4bfdb1c" data-status="exact" data-value="13">
+<title>lens_svg · Options::validate
+13 sites · exact
+crates/lens-svg/src/lib.rs:78 · 69 expressions</title>
+<rect x="515.9903" y="366.1510" width="46.5578" height="50.4439" fill="#bee4c2" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93f96d18d1d86bbbcc" data-status="exact" data-value="11">
+<title>lens_svg · &lt;Options as std::clone::Clone&gt;::clone
+11 sites · exact
+crates/lens-svg/src/lib.rs:44 · 57 expressions</title>
+<rect x="562.5481" y="366.1510" width="38.4608" height="50.4439" fill="#b7e2c4" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93f644513abbc380cd" data-status="exact" data-value="12">
+<title>lens_svg · Renderer::&lt;&apos;a&gt;::new
+12 sites · exact
+crates/lens-svg/src/lib.rs:116 · 42 expressions</title>
+<rect x="515.9903" y="416.5949" width="38.5603" height="37.0732" fill="#bae3c3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93c6f39681d181cfab" data-status="exact" data-value="6">
+<title>lens_svg · Renderer::&lt;&apos;a&gt;::render
+6 sites · exact
+crates/lens-svg/src/lib.rs:154 · 41 expressions</title>
+<rect x="515.9903" y="453.6681" width="38.5603" height="36.1905" fill="#a3decb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c934d3ad8d5f0b7b355" data-status="exact" data-value="1">
+<title>lens_svg · &lt;Options as std::default::Default&gt;::default
+1 sites · exact
+crates/lens-svg/src/lib.rs:60 · 14 expressions</title>
+<rect x="554.5507" y="416.5949" width="27.1006" height="17.5833" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c933e32ced39382889" data-status="exact" data-value="2">
+<title>lens_svg · &lt;Labels as std::cmp::PartialEq&gt;::eq
+2 sites · exact
+crates/lens-svg/src/lib.rs:19 · 10 expressions</title>
+<rect x="581.6513" y="416.5949" width="19.3576" height="17.5833" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c9362acf9e891997cc9" data-status="exact" data-value="2">
+<title>lens_svg · &lt;Theme as std::cmp::PartialEq&gt;::eq
+2 sites · exact
+crates/lens-svg/src/lib.rs:13 · 10 expressions</title>
+<rect x="554.5507" y="434.1782" width="16.0201" height="21.2465" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93f746882e2e8e47c0" data-status="exact" data-value="2">
+<title>lens_svg · &lt;Layout as std::cmp::PartialEq&gt;::eq
+2 sites · exact
+crates/lens-svg/src/lib.rs:26 · 10 expressions</title>
+<rect x="570.5708" y="434.1782" width="16.0201" height="21.2465" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c936ec15142a01a6f37" data-status="exact" data-value="1">
+<title>lens_svg · &lt;Layout as std::fmt::Debug&gt;::fmt
+1 sites · exact
+crates/lens-svg/src/lib.rs:26 · 9 expressions</title>
+<rect x="586.5908" y="434.1782" width="14.4181" height="21.2465" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93cd315159de3734db" data-status="exact" data-value="0">
+<title>lens_svg · Layout::label
+0 sites · exact
+crates/lens-svg/src/lib.rs:35 · 6 expressions</title>
+<rect x="554.5507" y="455.4247" width="15.8156" height="12.9127" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c935e8e69475a8c1ab2" data-status="exact" data-value="0">
+<title>lens_svg · Renderer::&lt;&apos;a&gt;::width
+0 sites · exact
+crates/lens-svg/src/lib.rs:138 · 5 expressions</title>
+<rect x="554.5507" y="468.3374" width="15.8156" height="10.7606" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c938186590464871b29" data-status="exact" data-value="2">
+<title>lens_svg · has_lens_header
+2 sites · exact
+crates/lens-svg/src/lib.rs:169 · 5 expressions</title>
+<rect x="554.5507" y="479.0980" width="15.8156" height="10.7606" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93a6c1c48496ccb497" data-status="exact" data-value="1">
+<title>lens_svg · Renderer::&lt;&apos;a&gt;::tile_count
+1 sites · exact
+crates/lens-svg/src/lib.rs:150 · 5 expressions</title>
+<rect x="570.3662" y="455.4247" width="11.7856" height="14.4400" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c931e2ca4888dabbbbb" data-status="exact" data-value="0">
+<title>lens_svg · Renderer::&lt;&apos;a&gt;::height
+0 sites · exact
+crates/lens-svg/src/lib.rs:142 · 4 expressions</title>
+<rect x="582.1519" y="455.4247" width="9.4285" height="14.4400" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c9342aabeafed59d56e" data-status="exact" data-value="0">
+<title>lens_svg · Renderer::&lt;&apos;a&gt;::selected
+0 sites · exact
+crates/lens-svg/src/lib.rs:146 · 4 expressions</title>
+<rect x="591.5804" y="455.4247" width="9.4285" height="14.4400" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93ee3f8075d4e02130" data-status="exact" data-value="1">
+<title>lens_svg · Renderer::&lt;&apos;a&gt;::layout
+1 sites · exact
+crates/lens-svg/src/lib.rs:134 · 4 expressions</title>
+<rect x="570.3662" y="469.8647" width="11.9166" height="11.4251" fill="#80d7d7" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c935008597d4a2f2c84" data-status="exact" data-value="0">
+<title>lens_svg · &lt;Layout as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-svg/src/lib.rs:26 · 3 expressions</title>
+<rect x="570.3662" y="481.2898" width="11.9166" height="8.5688" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93ccba313df0f9daa8" data-status="exact" data-value="0">
+<title>lens_svg · &lt;Labels as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-svg/src/lib.rs:19 · 3 expressions</title>
+<rect x="582.2828" y="469.8647" width="9.3630" height="10.9058" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93ead559b168324832" data-status="exact" data-value="0">
+<title>lens_svg · &lt;Theme as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-svg/src/lib.rs:13 · 3 expressions</title>
+<rect x="591.6459" y="469.8647" width="9.3630" height="10.9058" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93ffdf2d8248b2e41f" data-status="exact" data-value="0">
+<title>lens_svg · &lt;Layout as std::default::Default&gt;::default
+0 sites · exact
+crates/lens-svg/src/lib.rs:26 · 2 expressions</title>
+<rect x="582.2828" y="480.7705" width="7.4904" height="9.0881" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93336480c3bde71263" data-status="exact" data-value="0">
+<title>lens_svg · &lt;Labels as std::cmp::Eq&gt;::assert_receiver_is_total_eq
+0 sites · exact
+crates/lens-svg/src/lib.rs:19 · 1 expressions</title>
+<rect x="589.7733" y="480.7705" width="7.4904" height="4.5441" fill="#69d2df" stroke="#0d1b25" stroke-width="0.818"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c937542e1e1e08e294d" data-status="exact" data-value="0">
+<title>lens_svg · &lt;Theme as std::cmp::Eq&gt;::assert_receiver_is_total_eq
+0 sites · exact
+crates/lens-svg/src/lib.rs:13 · 1 expressions</title>
+<rect x="589.7733" y="485.3146" width="7.4904" height="4.5441" fill="#69d2df" stroke="#0d1b25" stroke-width="0.818"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93901e17afe35f06e7" data-status="exact" data-value="0">
+<title>lens_svg · &lt;Layout as std::cmp::Eq&gt;::assert_receiver_is_total_eq
+0 sites · exact
+crates/lens-svg/src/lib.rs:26 · 1 expressions</title>
+<rect x="597.2637" y="480.7705" width="3.7452" height="9.0881" fill="#69d2df" stroke="#0d1b25" stroke-width="0.674"/>
+</g>
+<g class="tile" data-id="e5ce749d23cf5c93bf97fe8e116b7bd3" data-status="exact" data-value="31">
+<title>lens_svg · grid::Grid::&lt;&apos;a&gt;::fit
+31 sites · exact
+crates/lens-svg/src/grid.rs:22 · 255 expressions</title>
+<rect x="515.9903" y="489.8586" width="85.0186" height="102.0888" fill="#ecedb2" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="558.500" y="536.943" font-weight="bold" font-size="11">fit</text><text x="558.500" y="551.903" font-size="10">31</text></g>
+</g>
+<g class="tile" data-id="14be24a440b23503fc0f323c79afbc1d" data-status="exact" data-value="52">
+<title>lens_compiler · hir::HirCollector::&lt;&apos;tcx&gt;::inspect
+52 sites · exact
+crates/lens-compiler/src/hir.rs:221 · 298 expressions</title>
+<rect x="617.0089" y="366.1510" width="125.1071" height="94.7341" fill="#ffe39e" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="679.562" y="408.838" font-weight="bold" font-size="13">inspect</text><text x="679.562" y="426.518" font-size="12">52</text></g>
+</g>
+<g class="tile" data-id="14be24a440b23503e53636da7a112737" data-status="exact" data-value="34">
+<title>lens_compiler · hir::HirCollector::&lt;&apos;tcx&gt;::call
+34 sites · exact
+crates/lens-compiler/src/hir.rs:144 · 174 expressions</title>
+<rect x="742.1160" y="366.1510" width="73.0491" height="94.7341" fill="#f2eeb0" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="778.641" y="409.558" font-weight="bold" font-size="11">call</text><text x="778.641" y="424.518" font-size="10">34</text></g>
+</g>
+<g class="tile" data-id="14be24a440b2350354d612f404e5adec" data-status="exact" data-value="40">
+<title>lens_compiler · hir::HirCollector::&lt;&apos;tcx&gt;::collect
+40 sites · exact
+crates/lens-compiler/src/hir.rs:30 · 156 expressions</title>
+<rect x="617.0089" y="460.8852" width="94.0711" height="65.9539" fill="#fef1ab" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="664.044" y="489.182" font-weight="bold" font-size="13">collect</text><text x="664.044" y="506.862" font-size="12">40</text></g>
+</g>
+<g class="tile" data-id="14be24a440b2350393f0f02663ec309f" data-status="exact" data-value="20">
+<title>lens_compiler · hir::HirCollector::&lt;&apos;tcx&gt;::global
+20 sites · exact
+crates/lens-compiler/src/hir.rs:103 · 154 expressions</title>
+<rect x="617.0089" y="526.8391" width="94.0711" height="65.1084" fill="#d2e8bb" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="664.044" y="554.713" font-weight="bold" font-size="13">global</text><text x="664.044" y="572.393" font-size="12">20</text></g>
+</g>
+<g class="tile" data-id="14be24a440b23503a1d0f0443a892f4d" data-status="exact" data-value="22">
+<title>lens_compiler · &lt;hir::HirCollector&lt;&apos;tcx&gt; as rustc_hir::intravisit::Visitor&lt;&apos;tcx&gt;&gt;::visit_expr
+22 sites · exact
+crates/lens-compiler/src/hir.rs:309 · 142 expressions</title>
+<rect x="711.0800" y="460.8852" width="104.0851" height="54.2590" fill="#d7e9b9" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="763.123" y="483.335" font-weight="bold" font-size="13">visit_expr</text><text x="763.123" y="501.015" font-size="12">22</text></g>
+</g>
+<g class="tile" data-id="14be24a440b23503fae18f81ff19083a" data-status="exact" data-value="10">
+<title>lens_compiler · hir::HirCollector::&lt;&apos;tcx&gt;::callee
+10 sites · exact
+crates/lens-compiler/src/hir.rs:193 · 59 expressions</title>
+<rect x="711.0800" y="515.1442" width="60.0690" height="39.0637" fill="#b3e1c5" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="741.115" y="530.716" font-weight="bold" font-size="11">callee</text><text x="741.115" y="545.676" font-size="10">10</text></g>
+</g>
+<g class="tile" data-id="14be24a440b23503dd691a0c971751c9" data-status="exact" data-value="16">
+<title>lens_compiler · hir::HirCollector::&lt;&apos;tcx&gt;::field
+16 sites · exact
+crates/lens-compiler/src/hir.rs:84 · 57 expressions</title>
+<rect x="711.0800" y="554.2079" width="60.0690" height="37.7395" fill="#c7e5be" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="741.115" y="569.118" font-weight="bold" font-size="11">field</text><text x="741.115" y="584.078" font-size="10">16</text></g>
+</g>
+<g class="tile" data-id="14be24a440b23503499df29d4a1707fb" data-status="exact" data-value="5">
+<title>lens_compiler · &lt;hir::HirCollector&lt;&apos;tcx&gt; as rustc_hir::intravisit::Visitor&lt;&apos;tcx&gt;&gt;::visit_nested_body
+5 sites · exact
+crates/lens-compiler/src/hir.rs:338 · 51 expressions</title>
+<rect x="771.1491" y="515.1442" width="44.0161" height="46.0820" fill="#9eddcd" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b235033f1430d4527cd9cf" data-status="exact" data-value="2">
+<title>lens_compiler · hir::HirCollector::&lt;&apos;tcx&gt;::branch
+2 sites · exact
+crates/lens-compiler/src/hir.rs:216 · 17 expressions</title>
+<rect x="771.1491" y="561.2261" width="22.0081" height="30.7213" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b235038a4690657498bdd0" data-status="exact" data-value="4">
+<title>lens_compiler · hir::HirCollector::&lt;&apos;tcx&gt;::event
+4 sites · exact
+crates/lens-compiler/src/hir.rs:77 · 17 expressions</title>
+<rect x="793.1571" y="561.2261" width="22.0081" height="30.7213" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b23503f95296e9c40ab9fa" data-status="exact" data-value="44">
+<title>lens_compiler · model::_::&lt;impl serde::Serialize for model::Function&gt;::serialize
+44 sites · exact
+crates/lens-compiler/src/model.rs:84 · 226 expressions</title>
+<rect x="815.1652" y="366.1510" width="103.7144" height="86.6646" fill="#ffeda7" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="867.022" y="404.803" font-weight="bold" font-size="13">serialize</text><text x="867.022" y="422.483" font-size="12">44</text></g>
+</g>
+<g class="tile" data-id="14be24a440b235039cc8d3091abee1d" data-status="exact" data-value="25">
+<title>lens_compiler · model::_::&lt;impl serde::Serialize for model::CrateFacts&gt;::serialize
+25 sites · exact
+crates/lens-compiler/src/model.rs:109 · 144 expressions</title>
+<rect x="918.8796" y="366.1510" width="66.0835" height="86.6646" fill="#deeab6" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="951.921" y="405.523" font-weight="bold" font-size="11">seria…</text><text x="951.921" y="420.483" font-size="10">25</text></g>
+</g>
+<g class="tile" data-id="14be24a440b23503280dffa45a82dd33" data-status="exact" data-value="26">
+<title>lens_compiler · model::_::&lt;impl serde::Serialize for model::Event&gt;::serialize
+26 sites · exact
+crates/lens-compiler/src/model.rs:57 · 141 expressions</title>
+<rect x="815.1652" y="452.8156" width="72.8930" height="76.9317" fill="#e1ebb5" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="851.612" y="487.321" font-weight="bold" font-size="11">serial…</text><text x="851.612" y="502.281" font-size="10">26</text></g>
+</g>
+<g class="tile" data-id="14be24a440b23503de5a5d2d7fcc76b9" data-status="exact" data-value="23">
+<title>lens_compiler · model::_::&lt;impl serde::Serialize for model::Call&gt;::serialize
+23 sites · exact
+crates/lens-compiler/src/model.rs:30 · 114 expressions</title>
+<rect x="815.1652" y="529.7473" width="72.8930" height="62.2001" fill="#dae9b8" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="851.612" y="556.887" font-weight="bold" font-size="11">serial…</text><text x="851.612" y="571.847" font-size="10">23</text></g>
+</g>
+<g class="tile" data-id="14be24a440b23503fb1230c9c6e4b4f" data-status="exact" data-value="16">
+<title>lens_compiler · model::_::&lt;impl serde::Serialize for model::Field&gt;::serialize
+16 sites · exact
+crates/lens-compiler/src/model.rs:49 · 90 expressions</title>
+<rect x="888.0582" y="452.8156" width="53.8360" height="66.4878" fill="#c7e5be" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="914.976" y="482.100" font-weight="bold" font-size="11">ser…</text><text x="914.976" y="497.060" font-size="10">16</text></g>
+</g>
+<g class="tile" data-id="14be24a440b235033e812756d31abea9" data-status="exact" data-value="13">
+<title>lens_compiler · model::_::&lt;impl serde::Serialize for model::Site&gt;::serialize
+13 sites · exact
+crates/lens-compiler/src/model.rs:9 · 72 expressions</title>
+<rect x="941.8942" y="452.8156" width="43.0688" height="66.4878" fill="#bee4c2" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b23503529c3c17d20b3877" data-status="exact" data-value="13">
+<title>lens_compiler · model::_::&lt;impl serde::Serialize for model::Instance&gt;::serialize
+13 sites · exact
+crates/lens-compiler/src/model.rs:102 · 72 expressions</title>
+<rect x="888.0582" y="519.3034" width="39.4189" height="72.6440" fill="#bee4c2" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b23503e9ba675552bf0c10" data-status="exact" data-value="14">
+<title>lens_compiler · model::_::&lt;impl serde::Serialize for model::CloneSite&gt;::serialize
+14 sites · exact
+crates/lens-compiler/src/model.rs:41 · 66 expressions</title>
+<rect x="927.4771" y="519.3034" width="57.4859" height="45.6620" fill="#c1e4c1" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="956.220" y="538.174" font-weight="bold" font-size="11">seri…</text><text x="956.220" y="553.134" font-size="10">14</text></g>
+</g>
+<g class="tile" data-id="14be24a440b23503d1026dcd76543d1e" data-status="exact" data-value="6">
+<title>lens_compiler · model::Site::new
+6 sites · exact
+crates/lens-compiler/src/model.rs:17 · 21 expressions</title>
+<rect x="927.4771" y="564.9654" width="30.9540" height="26.9821" fill="#a3decb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b235039186b9dc4ba46f90" data-status="exact" data-value="2">
+<title>lens_compiler · model::Event::new
+2 sites · exact
+crates/lens-compiler/src/model.rs:72 · 12 expressions</title>
+<rect x="958.4311" y="564.9654" width="26.5320" height="17.9880" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b23503322adfa69a8f70ec" data-status="exact" data-value="2">
+<title>lens_compiler · model::key
+2 sites · exact
+crates/lens-compiler/src/model.rs:5 · 6 expressions</title>
+<rect x="958.4311" y="582.9534" width="26.5320" height="8.9940" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b235036464cd269f2a2494" data-status="exact" data-value="22">
+<title>lens_compiler · &lt;mir::MirCollector&lt;&apos;_, &apos;tcx&gt; as rustc_middle::mir::visit::Visitor&lt;&apos;tcx&gt;&gt;::visit_terminator
+22 sites · exact
+crates/lens-compiler/src/mir.rs:114 · 126 expressions</title>
+<rect x="984.9631" y="366.1510" width="79.8372" height="62.7679" fill="#d7e9b9" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="1024.882" y="393.575" font-weight="bold" font-size="11">visit_t…</text><text x="1024.882" y="408.535" font-size="10">22</text></g>
+</g>
+<g class="tile" data-id="14be24a440b23503e0cc85d1c33bfc7c" data-status="exact" data-value="12">
+<title>lens_compiler · mir::MirCollector::&lt;&apos;a, &apos;tcx&gt;::copy
+12 sites · exact
+crates/lens-compiler/src/mir.rs:72 · 60 expressions</title>
+<rect x="1064.8003" y="366.1510" width="38.0177" height="62.7679" fill="#bae3c3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b235037dec7ce2356ca8f" data-status="exact" data-value="10">
+<title>lens_compiler · mir::install
+10 sites · exact
+crates/lens-compiler/src/mir.rs:15 · 47 expressions</title>
+<rect x="984.9631" y="428.9189" width="53.9652" height="34.6383" fill="#b3e1c5" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="1011.946" y="442.278" font-weight="bold" font-size="11">inst…</text><text x="1011.946" y="457.238" font-size="10">10</text></g>
+</g>
+<g class="tile" data-id="14be24a440b23503eebba5f09bb3032a" data-status="exact" data-value="7">
+<title>lens_compiler · mir::MirCollector::&lt;&apos;a, &apos;tcx&gt;::measure
+7 sites · exact
+crates/lens-compiler/src/mir.rs:55 · 40 expressions</title>
+<rect x="984.9631" y="463.5572" width="53.9652" height="29.4794" fill="#a7dfc9" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="1011.946" y="482.037" font-weight="bold" font-size="11">meas…</text></g>
+</g>
+<g class="tile" data-id="14be24a440b2350314bf2ebd392a7947" data-status="exact" data-value="2">
+<title>lens_compiler · &lt;mir::MirCollector&lt;&apos;_, &apos;tcx&gt; as rustc_middle::mir::visit::Visitor&lt;&apos;tcx&gt;&gt;::visit_statement
+2 sites · exact
+crates/lens-compiler/src/mir.rs:105 · 27 expressions</title>
+<rect x="1038.9282" y="428.9189" width="31.9449" height="33.6151" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b2350345e1c428e5a3b8b9" data-status="exact" data-value="8">
+<title>lens_compiler · mir::MirCollector::&lt;&apos;a, &apos;tcx&gt;::collect
+8 sites · exact
+crates/lens-compiler/src/mir.rs:41 · 27 expressions</title>
+<rect x="1070.8731" y="428.9189" width="31.9449" height="33.6151" fill="#abe0c8" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b23503d1b490b7809feed8" data-status="exact" data-value="6">
+<title>lens_compiler · mir::MirCollector::&lt;&apos;a, &apos;tcx&gt;::pointer_copy
+6 sites · exact
+crates/lens-compiler/src/mir.rs:86 · 27 expressions</title>
+<rect x="1038.9282" y="462.5340" width="35.2046" height="30.5026" fill="#a3decb" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b235031a134cad33db1561" data-status="exact" data-value="4">
+<title>lens_compiler · &lt;mir::MirCollector&lt;&apos;_, &apos;tcx&gt; as rustc_middle::mir::visit::Visitor&lt;&apos;tcx&gt;&gt;::visit_operand
+4 sites · exact
+crates/lens-compiler/src/mir.rs:98 · 22 expressions</title>
+<rect x="1074.1328" y="462.5340" width="28.6852" height="30.5026" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b23503bf475c41569fe34c" data-status="exact" data-value="36">
+<title>lens_compiler · &lt;impl model::CrateFacts&gt;::collect
+36 sites · exact
+crates/lens-compiler/src/main.rs:34 · 140 expressions</title>
+<rect x="1102.8180" y="366.1510" width="81.1820" height="68.5868" fill="#f6efae" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="1143.409" y="396.484" font-weight="bold" font-size="11">collect</text><text x="1143.409" y="411.444" font-size="10">36</text></g>
+</g>
+<g class="tile" data-id="14be24a440b235033aa2744dc77c0183" data-status="exact" data-value="21">
+<title>lens_compiler · &lt;Lens as rustc_driver::Callbacks&gt;::after_analysis
+21 sites · exact
+crates/lens-compiler/src/main.rs:95 · 70 expressions</title>
+<rect x="1102.8180" y="434.7378" width="47.7541" height="58.2988" fill="#d5e8ba" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b23503d06ab6c65305c8b2" data-status="exact" data-value="12">
+<title>lens_compiler · main
+12 sites · exact
+crates/lens-compiler/src/main.rs:109 · 45 expressions</title>
+<rect x="1150.5721" y="434.7378" width="33.4279" height="53.5397" fill="#bae3c3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b235034fc3413e8643cdcf" data-status="exact" data-value="1">
+<title>lens_compiler · &lt;Lens as rustc_driver::Callbacks&gt;::config
+1 sites · exact
+crates/lens-compiler/src/main.rs:91 · 4 expressions</title>
+<rect x="1150.5721" y="488.2775" width="33.4279" height="4.7591" fill="#80d7d7" stroke="#0d1b25" stroke-width="0.857"/>
+</g>
+<g class="tile" data-id="14be24a440b23503357ee2a5412b89ba" data-status="exact" data-value="32">
+<title>lens_compiler · effects::Api::new
+32 sites · exact
+crates/lens-compiler/src/effects.rs:15 · 110 expressions</title>
+<rect x="984.9631" y="493.0366" width="79.6148" height="54.9505" fill="#eeedb1" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="1024.770" y="516.552" font-weight="bold" font-size="11">new</text><text x="1024.770" y="531.512" font-size="10">32</text></g>
+</g>
+<g class="tile" data-id="14be24a440b23503937a959d01c4691b" data-status="exact" data-value="18">
+<title>lens_compiler · effects::Api::effect
+18 sites · exact
+crates/lens-compiler/src/effects.rs:59 · 88 expressions</title>
+<rect x="984.9631" y="547.9871" width="79.6148" height="43.9604" fill="#cde7bc" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="1024.770" y="566.007" font-weight="bold" font-size="11">effect</text><text x="1024.770" y="580.967" font-size="10">18</text></g>
+</g>
+<g class="tile" data-id="14be24a440b2350343d57cdb1805781a" data-status="exact" data-value="7">
+<title>lens_compiler · effects::Api::atomic_access
+7 sites · exact
+crates/lens-compiler/src/effects.rs:103 · 38 expressions</title>
+<rect x="1064.5778" y="493.0366" width="23.7236" height="63.7053" fill="#a7dfc9" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b23503298936a2697f6a7a" data-status="exact" data-value="4">
+<title>lens_compiler · effects::Api::atomic
+4 sites · exact
+crates/lens-compiler/src/effects.rs:53 · 21 expressions</title>
+<rect x="1064.5778" y="556.7419" width="23.7236" height="35.2055" fill="#98dccf" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b2350371ca6dfa3023ee06" data-status="exact" data-value="22">
+<title>lens_compiler · concurrency::library::classify
+22 sites · exact
+crates/lens-compiler/src/concurrency/library.rs:4 · 93 expressions</title>
+<rect x="1088.3014" y="493.0366" width="69.5310" height="53.1957" fill="#d7e9b9" stroke="#0d1b25" stroke-width="1.300"/>
+<g fill="#0c2933" text-anchor="middle" pointer-events="none"><text x="1123.067" y="515.674" font-weight="bold" font-size="11">classify</text><text x="1123.067" y="530.634" font-size="10">22</text></g>
+</g>
+<g class="tile" data-id="14be24a440b235033d5557b15b3589bc" data-status="exact" data-value="0">
+<title>lens_compiler · concurrency::library::thread
+0 sites · exact
+crates/lens-compiler/src/concurrency/library.rs:70 · 7 expressions</title>
+<rect x="1157.8324" y="493.0366" width="13.0838" height="21.2783" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b235036e7c30ca1cb2b0bd" data-status="exact" data-value="0">
+<title>lens_compiler · concurrency::library::channel
+0 sites · exact
+crates/lens-compiler/src/concurrency/library.rs:267 · 7 expressions</title>
+<rect x="1170.9162" y="493.0366" width="13.0838" height="21.2783" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b23503829e00825bb46be" data-status="exact" data-value="0">
+<title>lens_compiler · concurrency::library::synchronization
+0 sites · exact
+crates/lens-compiler/src/concurrency/library.rs:187 · 7 expressions</title>
+<rect x="1157.8324" y="514.3149" width="13.0838" height="21.2783" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b23503a40f34224df5cd66" data-status="exact" data-value="0">
+<title>lens_compiler · concurrency::library::executor
+0 sites · exact
+crates/lens-compiler/src/concurrency/library.rs:126 · 7 expressions</title>
+<rect x="1170.9162" y="514.3149" width="13.0838" height="21.2783" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b23503a751e0565a0eda9c" data-status="exact" data-value="0">
+<title>lens_compiler · concurrency::library::parallel
+0 sites · exact
+crates/lens-compiler/src/concurrency/library.rs:84 · 7 expressions</title>
+<rect x="1157.8324" y="535.5932" width="26.1676" height="10.6391" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b23503b37216fc63f3b781" data-status="exact" data-value="13">
+<title>lens_compiler · concurrency::Detector::&lt;&apos;tcx&gt;::future
+13 sites · exact
+crates/lens-compiler/src/concurrency.rs:44 · 47 expressions</title>
+<rect x="1088.3014" y="546.2324" width="40.8894" height="45.7151" fill="#bee4c2" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b23503bc3e07237d2977a6" data-status="exact" data-value="8">
+<title>lens_compiler · concurrency::combinator
+8 sites · exact
+crates/lens-compiler/src/concurrency.rs:77 · 28 expressions</title>
+<rect x="1129.1908" y="546.2324" width="24.3596" height="45.7151" fill="#abe0c8" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b23503ae0acd75149939be" data-status="exact" data-value="5">
+<title>lens_compiler · concurrency::Detector::&lt;&apos;tcx&gt;::call
+5 sites · exact
+crates/lens-compiler/src/concurrency.rs:32 · 20 expressions</title>
+<rect x="1153.5505" y="546.2324" width="30.4495" height="26.1229" fill="#9eddcd" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b23503db774d29f1520917" data-status="exact" data-value="0">
+<title>lens_compiler · concurrency::Operation::kind
+0 sites · exact
+crates/lens-compiler/src/concurrency.rs:18 · 7 expressions</title>
+<rect x="1153.5505" y="572.3553" width="14.2098" height="19.5922" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b2350328281f2ae7b825b8" data-status="exact" data-value="2">
+<title>lens_compiler · &lt;concurrency::Detector&lt;&apos;tcx&gt; as std::default::Default&gt;::default
+2 sites · exact
+crates/lens-compiler/src/concurrency.rs:28 · 5 expressions</title>
+<rect x="1167.7602" y="572.3553" width="16.2398" height="12.2451" fill="#8ad9d3" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g class="tile" data-id="14be24a440b23503190b10c859496c9b" data-status="exact" data-value="0">
+<title>lens_compiler · &lt;concurrency::Operation as std::clone::Clone&gt;::clone
+0 sites · exact
+crates/lens-compiler/src/concurrency.rs:9 · 3 expressions</title>
+<rect x="1167.7602" y="584.6004" width="16.2398" height="7.3471" fill="#69d2df" stroke="#0d1b25" stroke-width="1.300"/>
+</g>
+<g pointer-events="none" fill="none" stroke="#0d1b25">
+<rect x="0.0000" y="34.0000" width="174.7147" height="160.1890" stroke-width="1.200"/>
+<rect x="0.0000" y="34.0000" width="174.7147" height="160.1890" stroke-width="2.000"/>
+<rect x="0.0000" y="194.1890" width="174.7147" height="121.9621" stroke-width="1.200"/>
+<rect x="0.0000" y="194.1890" width="174.7147" height="121.9621" stroke-width="2.000"/>
+<rect x="174.7147" y="34.0000" width="119.3414" height="156.2324" stroke-width="1.200"/>
+<rect x="174.7147" y="34.0000" width="119.3414" height="156.2324" stroke-width="2.000"/>
+<rect x="174.7147" y="190.2324" width="119.3414" height="125.9186" stroke-width="1.200"/>
+<rect x="174.7147" y="190.2324" width="119.3414" height="125.9186" stroke-width="2.000"/>
+<rect x="294.0562" y="34.0000" width="138.2923" height="105.7887" stroke-width="1.200"/>
+<rect x="294.0562" y="34.0000" width="138.2923" height="105.7887" stroke-width="2.000"/>
+<rect x="294.0562" y="139.7887" width="138.2923" height="88.6843" stroke-width="1.200"/>
+<rect x="294.0562" y="139.7887" width="138.2923" height="88.6843" stroke-width="2.000"/>
+<rect x="294.0562" y="228.4729" width="138.2923" height="87.6781" stroke-width="1.200"/>
+<rect x="294.0562" y="228.4729" width="138.2923" height="87.6781" stroke-width="2.000"/>
+<rect x="432.3485" y="34.0000" width="90.8497" height="123.6188" stroke-width="1.200"/>
+<rect x="432.3485" y="34.0000" width="90.8497" height="123.6188" stroke-width="2.000"/>
+<rect x="523.1982" y="34.0000" width="83.9355" height="123.6188" stroke-width="1.200"/>
+<rect x="523.1982" y="34.0000" width="83.9355" height="123.6188" stroke-width="2.000"/>
+<rect x="432.3485" y="157.6188" width="74.7288" height="84.8520" stroke-width="1.200"/>
+<rect x="432.3485" y="157.6188" width="74.7288" height="84.8520" stroke-width="2.000"/>
+<rect x="432.3485" y="242.4708" width="74.7288" height="73.6803" stroke-width="1.200"/>
+<rect x="432.3485" y="242.4708" width="74.7288" height="73.6803" stroke-width="2.000"/>
+<rect x="507.0773" y="157.6188" width="100.0564" height="54.2347" stroke-width="1.200"/>
+<rect x="507.0773" y="157.6188" width="100.0564" height="54.2347" stroke-width="2.000"/>
+<rect x="507.0773" y="211.8535" width="57.6680" height="80.6568" stroke-width="1.200"/>
+<rect x="507.0773" y="211.8535" width="57.6680" height="80.6568" stroke-width="2.000"/>
+<rect x="564.7453" y="211.8535" width="42.3884" height="80.6568" stroke-width="1.200"/>
+<rect x="564.7453" y="211.8535" width="42.3884" height="80.6568" stroke-width="2.000"/>
+<rect x="507.0773" y="292.5103" width="60.5383" height="23.6408" stroke-width="1.200"/>
+<rect x="507.0773" y="292.5103" width="60.5383" height="23.6408" stroke-width="2.000"/>
+<rect x="567.6156" y="292.5103" width="39.5181" height="23.6408" stroke-width="1.200"/>
+<rect x="567.6156" y="292.5103" width="39.5181" height="23.6408" stroke-width="2.000"/>
+<rect x="0.0000" y="34.0000" width="607.1337" height="282.1510" stroke-width="4.000"/>
+<rect x="623.1337" y="34.0000" width="225.4323" height="142.9050" stroke-width="1.200"/>
+<rect x="623.1337" y="34.0000" width="225.4323" height="142.9050" stroke-width="2.000"/>
+<rect x="623.1337" y="176.9050" width="225.4323" height="139.2461" stroke-width="1.200"/>
+<rect x="623.1337" y="176.9050" width="225.4323" height="139.2461" stroke-width="2.000"/>
+<rect x="848.5660" y="34.0000" width="186.2594" height="150.0588" stroke-width="1.200"/>
+<rect x="848.5660" y="34.0000" width="186.2594" height="150.0588" stroke-width="2.000"/>
+<rect x="848.5660" y="184.0588" width="186.2594" height="132.0922" stroke-width="1.200"/>
+<rect x="848.5660" y="184.0588" width="186.2594" height="132.0922" stroke-width="2.000"/>
+<rect x="1034.8254" y="34.0000" width="149.1746" height="116.4307" stroke-width="1.200"/>
+<rect x="1034.8254" y="34.0000" width="149.1746" height="116.4307" stroke-width="2.000"/>
+<rect x="1034.8254" y="150.4307" width="149.1746" height="88.9423" stroke-width="1.200"/>
+<rect x="1034.8254" y="150.4307" width="149.1746" height="88.9423" stroke-width="2.000"/>
+<rect x="1034.8254" y="239.3731" width="107.1233" height="76.7779" stroke-width="1.200"/>
+<rect x="1034.8254" y="239.3731" width="107.1233" height="76.7779" stroke-width="2.000"/>
+<rect x="1141.9487" y="239.3731" width="42.0513" height="76.7779" stroke-width="1.200"/>
+<rect x="1141.9487" y="239.3731" width="42.0513" height="76.7779" stroke-width="2.000"/>
+<rect x="623.1337" y="34.0000" width="560.8663" height="282.1510" stroke-width="4.000"/>
+<rect x="0.0000" y="366.1510" width="515.9903" height="225.7964" stroke-width="1.200"/>
+<rect x="0.0000" y="366.1510" width="515.9903" height="225.7964" stroke-width="2.000"/>
+<rect x="515.9903" y="366.1510" width="85.0186" height="123.7076" stroke-width="1.200"/>
+<rect x="515.9903" y="366.1510" width="85.0186" height="123.7076" stroke-width="2.000"/>
+<rect x="515.9903" y="489.8586" width="85.0186" height="102.0888" stroke-width="1.200"/>
+<rect x="515.9903" y="489.8586" width="85.0186" height="102.0888" stroke-width="2.000"/>
+<rect x="0.0000" y="366.1510" width="601.0089" height="225.7964" stroke-width="4.000"/>
+<rect x="617.0089" y="366.1510" width="198.1563" height="225.7964" stroke-width="1.200"/>
+<rect x="617.0089" y="366.1510" width="198.1563" height="225.7964" stroke-width="2.000"/>
+<rect x="815.1652" y="366.1510" width="169.7979" height="225.7964" stroke-width="1.200"/>
+<rect x="815.1652" y="366.1510" width="169.7979" height="225.7964" stroke-width="2.000"/>
+<rect x="984.9631" y="366.1510" width="117.8549" height="126.8856" stroke-width="1.200"/>
+<rect x="984.9631" y="366.1510" width="117.8549" height="126.8856" stroke-width="2.000"/>
+<rect x="1102.8180" y="366.1510" width="81.1820" height="126.8856" stroke-width="1.200"/>
+<rect x="1102.8180" y="366.1510" width="81.1820" height="126.8856" stroke-width="2.000"/>
+<rect x="984.9631" y="493.0366" width="103.3384" height="98.9108" stroke-width="1.200"/>
+<rect x="984.9631" y="493.0366" width="103.3384" height="98.9108" stroke-width="2.000"/>
+<rect x="1088.3014" y="493.0366" width="95.6986" height="53.1957" stroke-width="1.200"/>
+<rect x="1088.3014" y="493.0366" width="95.6986" height="53.1957" stroke-width="2.000"/>
+<rect x="1088.3014" y="546.2324" width="95.6986" height="45.7151" stroke-width="1.200"/>
+<rect x="1088.3014" y="546.2324" width="95.6986" height="45.7151" stroke-width="2.000"/>
+<rect x="617.0089" y="366.1510" width="566.9911" height="225.7964" stroke-width="4.000"/>
+</g>
+</g>
+<g transform="translate(0 721.00)" font-size="14" fill="#acbfce"><text x="28">373 functions  ·  4 crates  ·  34 files</text><text x="1212.00" text-anchor="end"></text></g>
+</svg>

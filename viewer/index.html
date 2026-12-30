@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>Rustc Lens · Workspace map</title>
+<style>{style}</style>
+</head>
+<body>
+<header>
+  <h1><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="14" height="26" rx="2" fill="#70d7e2"/><rect x="17" y="1" width="10" height="10" rx="2" fill="#ff9c55"/><rect x="17" y="13" width="10" height="14" rx="2" fill="#ffefac"/></svg>Rustc Lens</h1>
+  <label>Color by<select id="metric"></select></label>
+  <label id="locality-control" hidden>Call sites<select id="locality"><option value="workspace">Workspace only</option><option value="classified">All classified</option></select></label>
+  <label>Compare within<select id="scope"><option value="workspace">Workspace</option><option value="crate_id">Crate</option><option value="module_id">Module</option><option value="file">File</option></select></label>
+  <label>Scale<select id="scale"><option value="sqrt">Square root</option><option value="linear">Linear</option><option value="log">Logarithmic</option><option value="percentile">Percentile</option></select></label>
+  <label class="check"><input type="checkbox" id="rate">Per 100 expr.</label>
+  <label class="check"><input type="checkbox" id="exclude">Hide macro-only</label>
+</header>
+<main>
+ <section class="stage">
+  <nav aria-label="Filter functions">
+   <div class="filters">
+    <label>Crate<select id="crate"></select></label>
+    <label>Module<select id="module"></select></label>
+    <label>File<select id="file"></select></label>
+    <button id="home">Reset location</button>
+   </div>
+   <div class="status"><span id="selection"></span><span id="population" aria-live="polite"></span></div>
+  </nav>
+  <div class="plot"><canvas id="map" aria-label="Treemap of functions. Use the searchable list to select a function by keyboard."></canvas><div id="tip" hidden></div></div>
+  <footer id="legend"></footer>
+ </section>
+ <aside>
+  <div class="search"><input type="search" placeholder="Search functions or paths" aria-label="Search functions or paths" id="search"><span id="hits"></span></div>
+  <div id="symbols"></div>
+  <article id="inspector"></article>
+ </aside>
+</main>
+<dialog id="source"><nav><strong id="filename"></strong><button id="close">Close</button></nav><pre id="code"></pre></dialog>
+<script id="facts" type="application/json">{data}</script>
+<script>{script}</script>
+</body>
+</html>

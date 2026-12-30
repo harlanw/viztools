@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = ["crates/lens-core", "crates/lens-compiler", "crates/lens-svg", "crates/lens-cli"]
+default-members = ["crates/lens-core", "crates/lens-svg", "crates/lens-cli"]
+exclude = ["tests/workspace"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+publish = false

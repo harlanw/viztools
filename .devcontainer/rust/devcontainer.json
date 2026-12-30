@@ -1,0 +1,19 @@
+{
+    "name": "Rustc Lens",
+    "build": {
+        "dockerfile": "../Containerfile",
+        "context": "..",
+        "target": "rust"
+    },
+    "workspaceMount": "type=bind,source=${localWorkspaceFolder},target=/workspace,bind-nonrecursive=true",
+    "workspaceFolder": "/workspace",
+    "remoteUser": "node",
+    "containerUser": "node",
+    "updateRemoteUserUID": false,
+    "runArgs": [
+        "--userns=keep-id:uid=1000,gid=1000",
+        "--cap-drop=ALL",
+        "--security-opt=no-new-privileges",
+        "--http-proxy=false"
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "name": "Rustc Lens + Codex",
+    "build": {
+        "dockerfile": "Containerfile",
+        "context": ".",
+        "target": "codex"
+    },
+    "workspaceMount": "type=bind,source=${localWorkspaceFolder},target=/workspace,bind-nonrecursive=true",
+    "workspaceFolder": "/workspace",
+    "remoteUser": "node",
+    "containerUser": "node",
+    "updateRemoteUserUID": false,
+    "mounts": [
+        "type=volume,source=codex-state-${devcontainerId},target=/home/node/.codex"
+    ],
+    "runArgs": [
+        "--userns=keep-id:uid=1000,gid=1000",
+        "--cap-drop=ALL",
+        "--security-opt=no-new-privileges",
+        "--http-proxy=false"
+    ]
+}

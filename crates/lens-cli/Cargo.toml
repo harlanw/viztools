@@ -1,0 +1,13 @@
+[package]
+name = "lens-cli"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "lens"
+path = "src/main.rs"
+
+[dependencies]
+lens-core = { path = "../lens-core" }
+lens-svg = { path = "../lens-svg" }

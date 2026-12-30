@@ -1,0 +1,12 @@
+version = 4
+
+[[package]]
+name = "app"
+version = "0.1.0"
+dependencies = [
+ "logic",
+]
+
+[[package]]
+name = "logic"
+version = "0.1.0"

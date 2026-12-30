@@ -1,0 +1,27 @@
+FROM docker.io/library/node:24-bookworm AS rust
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential cmake ninja-build pkg-config less vim-tiny \
+    && rm -rf /var/lib/apt/lists/*
+USER node
+ENV HOME=/home/node
+ENV PATH="/home/node/.cargo/bin:${PATH}"
+WORKDIR /home/node
+
+RUN curl --proto '=https' --tlsv1.2 -fsS https://sh.rustup.rs -o /tmp/rustup-init.sh \
+    && sh /tmp/rustup-init.sh -y --no-modify-path \
+        --profile minimal --default-toolchain nightly-2025-03-01 \
+    && rm /tmp/rustup-init.sh \
+    && rustup component add rustc-dev llvm-tools \
+    && rustc --version \
+    && cargo --version
+
+CMD ["bash", "-i"]
+
+FROM rust AS codex
+USER root
+RUN HOME=/root npm install --global @openai/codex
+COPY --chmod=0755 codex-ipv4.cjs /usr/local/bin/codex-ipv4
+USER node
+RUN mkdir -m 700 /home/node/.codex \
+    && echo "alias codex='codex-ipv4'" >> /home/node/.bashrc \
+    && codex-ipv4 --version

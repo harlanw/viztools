@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -eu
+project=$(pwd -P)
+kit=$(cd -- "$(dirname -- "$0")" && pwd -P)
+if [[ "$project" == / || "$project" == "$HOME" || "$kit/" == "$project/"* ]]; then
+    echo "Run from a project directory separate from the launcher and your home root." >&2
+    exit 1
+fi
+if [[ $(podman info --format '{{.Host.Security.Rootless}}') != true ]]; then
+    echo "Select a rootless Podman service." >&2
+    exit 1
+fi
+args=(--workspace-folder "$project" --config "$kit/.devcontainer/devcontainer.json" --docker-path podman)
+devcontainer up "${args[@]}"
+if [[ $# == 0 ]]; then set -- bash; fi
+exec devcontainer exec "${args[@]}" "$@"
